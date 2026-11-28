@@ -55,4 +55,5 @@ export default {
   in_installer: "Incluído no instalador do firmware.",
   bios_inc: "BIOS incluída",
   officials: "Oficiais",
+  extractor: "Criar dados",
 };

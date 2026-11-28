@@ -55,4 +55,5 @@ export default {
   in_installer: "已包含在固件的安装程序中。",
   bios_inc: "已附带 BIOS",
   officials: "官方",
+  extractor: "生成数据",
 };

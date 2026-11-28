@@ -659,6 +659,10 @@
       "desc": {
         "en": "The Legend of Zelda: A Link to the Past, from the zelda3 reimplementation.",
         "es": "The Legend of Zelda: A Link to the Past, a partir de la reimplementación zelda3."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/assets-extractor-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -672,6 +676,10 @@
       "desc": {
         "en": "Super Mario World, from the smw reimplementation.",
         "es": "Super Mario World, a partir de la reimplementación smw."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/assets-extractor-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -731,6 +739,17 @@
       "desc": {
         "en": "Tomb Raider on the OpenLara engine.",
         "es": "Tomb Raider con el motor OpenLara."
+      }
+    },
+    {
+      "repo": "julenvitoria/assets-extractor-retro-go-sd",
+      "name": "Assets Extractor",
+      "kind": "tool",
+      "system": "Web",
+      "web": "https://julenvitoria.github.io/assets-extractor-retro-go-sd/",
+      "desc": {
+        "en": "Makes the asset files the Super Mario World and Zelda 3 ports need from your own ROM, in your browser (Zelda 3 in several languages).",
+        "es": "Crea los archivos de datos que necesitan los ports de Super Mario World y Zelda 3 a partir de tu propia ROM, en tu navegador (Zelda 3 en varios idiomas)."
       }
     }
   ]

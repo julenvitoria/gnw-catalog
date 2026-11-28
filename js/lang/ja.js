@@ -55,4 +55,5 @@ export default {
   in_installer: "ファームウェアのインストーラーに含まれています。",
   bios_inc: "BIOS 同梱",
   officials: "公式",
+  extractor: "データを作成",
 };
