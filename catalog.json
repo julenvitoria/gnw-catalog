@@ -751,6 +751,22 @@
         "en": "Makes the asset files the Super Mario World and Zelda 3 ports need from your own ROM, in your browser (Zelda 3 in several languages).",
         "es": "Crea los archivos de datos que necesitan los ports de Super Mario World y Zelda 3 a partir de tu propia ROM, en tu navegador (Zelda 3 en varios idiomas)."
       }
+    },
+    {
+      "repo": "BrianPugh/retro-go-sd-earthbound",
+      "name": "EarthBound",
+      "kind": "homebrew",
+      "system": "Port",
+      "asset": "EarthBound-*.zip",
+      "data": "own",
+      "extra": {
+        "url": "https://brianpugh.github.io/retro-go-sd-earthbound/",
+        "label": "extractor"
+      },
+      "desc": {
+        "en": "Native C reimplementation of EarthBound (SNES), with saves and save states. Its page makes earthbound_assets.dat from your US ROM.",
+        "es": "Reimplementación nativa en C de EarthBound (SNES), con partidas y estados guardados. Su página crea earthbound_assets.dat a partir de tu ROM americana."
+      }
     }
   ]
 }
