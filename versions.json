@@ -1,4 +1,15 @@
 {
+  "BrianPugh/retro-go-sd-earthbound": {
+    "pre": null,
+    "release": {
+      "date": "2026-10-29",
+      "download": "https://github.com/BrianPugh/retro-go-sd-earthbound/releases/download/v0.1.4/EarthBound-v0.1.4.zip",
+      "file": "EarthBound-v0.1.4.zip",
+      "size": 252895,
+      "url": "https://github.com/BrianPugh/retro-go-sd-earthbound/releases/tag/v0.1.4",
+      "version": "v0.1.4"
+    }
+  },
   "Macs75/gba-retro-go-sd": {
     "pre": null,
     "release": {
