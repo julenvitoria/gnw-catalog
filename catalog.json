@@ -137,6 +137,10 @@
       "desc": {
         "en": "Neo Geo AES/MVS emulator.",
         "es": "Emulador de Neo Geo AES/MVS."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -178,6 +182,10 @@
       "desc": {
         "en": "Epic MegaGames' Tyrian (1995), on the OpenTyrian engine.",
         "es": "Tyrian de Epic MegaGames (1995), con el motor OpenTyrian."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -199,6 +207,10 @@
       "desc": {
         "en": "Prince of Persia, the 1989/1990 DOS version.",
         "es": "Prince of Persia, la versión de DOS de 1989/1990."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -210,6 +222,10 @@
       "desc": {
         "en": "Eric Chahi's Another World (1991), PC DOS version.",
         "es": "Another World de Eric Chahi (1991), versión de PC DOS."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -221,6 +237,10 @@
       "desc": {
         "en": "Epic MegaGames' Jazz Jackrabbit (1994), DOS version.",
         "es": "Jazz Jackrabbit de Epic MegaGames (1994), versión de DOS."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -263,6 +283,10 @@
       "desc": {
         "en": "Terry Cavanagh's VVVVVV (2.4.2).",
         "es": "VVVVVV de Terry Cavanagh (2.4.2)."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -274,6 +298,10 @@
       "desc": {
         "en": "Delphine Software's Flashback (1992), PC DOS version.",
         "es": "Flashback de Delphine Software (1992), versión de PC DOS."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -285,6 +313,10 @@
       "desc": {
         "en": "id Software's Wolfenstein 3D (1992), on the Wolf4SDL engine.",
         "es": "Wolfenstein 3D de id Software (1992), con el motor Wolf4SDL."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -379,6 +411,10 @@
       "desc": {
         "en": "Doom and Doom II engine (Chocolate Doom / rp2040-doom). Converts your WADs to .whd.",
         "es": "Motor de Doom y Doom II (Chocolate Doom / rp2040-doom). Usa tus WAD convertidos a .whd."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -586,6 +622,10 @@
       "desc": {
         "en": "Neo Geo AES/MVS emulator.",
         "es": "Emulador de Neo Geo AES/MVS."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -661,7 +701,7 @@
         "es": "The Legend of Zelda: A Link to the Past, a partir de la reimplementación zelda3."
       },
       "extra": {
-        "url": "https://julenvitoria.github.io/assets-extractor-retro-go-sd/",
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
         "label": "extractor"
       }
     },
@@ -678,7 +718,7 @@
         "es": "Super Mario World, a partir de la reimplementación smw."
       },
       "extra": {
-        "url": "https://julenvitoria.github.io/assets-extractor-retro-go-sd/",
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
         "label": "extractor"
       }
     },
@@ -739,17 +779,21 @@
       "desc": {
         "en": "Tomb Raider on the OpenLara engine.",
         "es": "Tomb Raider con el motor OpenLara."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
-      "repo": "julenvitoria/assets-extractor-retro-go-sd",
-      "name": "Assets Extractor",
+      "repo": "julenvitoria/game-prep-retro-go-sd",
+      "name": "G&W Game Prep",
       "kind": "tool",
       "system": "Web",
-      "web": "https://julenvitoria.github.io/assets-extractor-retro-go-sd/",
+      "web": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
       "desc": {
-        "en": "Makes the asset files the Super Mario World and Zelda 3 ports need from your own ROM, in your browser (Zelda 3 in several languages).",
-        "es": "Crea los archivos de datos que necesitan los ports de Super Mario World y Zelda 3 a partir de tu propia ROM, en tu navegador (Zelda 3 en varios idiomas)."
+        "en": "Makes the data files that ports need from your own game files, in your browser: Super Mario World, Zelda 3, Doom, Neo Geo, Another World, Tomb Raider, Wolfenstein 3D, VVVVVV, Tyrian, Prince of Persia, Flashback and Jazz Jackrabbit.",
+        "es": "Crea los archivos de datos que necesitan los ports a partir de tus propios archivos del juego, en tu navegador: Super Mario World, Zelda 3, Doom, Neo Geo, Another World, Tomb Raider, Wolfenstein 3D, VVVVVV, Tyrian, Prince of Persia, Flashback y Jazz Jackrabbit."
       }
     },
     {
