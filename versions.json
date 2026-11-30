@@ -243,9 +243,9 @@
   "julenvitoria/scummvm-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-11-28",
-      "download": "https://github.com/julenvitoria/scummvm-retro-go-sd/releases/download/v0.7.3/scummvm-retro-go-sd-v0.7.3.zip",
-      "file": "scummvm-retro-go-sd-v0.7.3.zip",
+      "date": "2026-11-30",
+      "download": "https://github.com/julenvitoria/scummvm-retro-go-sd/releases/download/v0.7.4/scummvm-retro-go-sd-v0.7.4.zip",
+      "file": "scummvm-retro-go-sd-v0.7.4.zip",
       "info": {
         "abi": 2,
         "core": "ScummVM (LucasArts)",
@@ -260,9 +260,9 @@
           }
         ]
       },
-      "size": 19198249,
-      "url": "https://github.com/julenvitoria/scummvm-retro-go-sd/releases/tag/v0.7.3",
-      "version": "v0.7.3"
+      "size": 19203988,
+      "url": "https://github.com/julenvitoria/scummvm-retro-go-sd/releases/tag/v0.7.4",
+      "version": "v0.7.4"
     }
   },
   "landsat77/another-world-gnw": {
