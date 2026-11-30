@@ -792,8 +792,8 @@
       "system": "Web",
       "web": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
       "desc": {
-        "en": "Makes the data files that ports need from your own game files, in your browser: Super Mario World, Zelda 3, Doom, Neo Geo, Another World, Tomb Raider, Wolfenstein 3D, VVVVVV, Tyrian, Prince of Persia, Flashback and Jazz Jackrabbit.",
-        "es": "Crea los archivos de datos que necesitan los ports a partir de tus propios archivos del juego, en tu navegador: Super Mario World, Zelda 3, Doom, Neo Geo, Another World, Tomb Raider, Wolfenstein 3D, VVVVVV, Tyrian, Prince of Persia, Flashback y Jazz Jackrabbit."
+        "en": "Makes the data files that ports need from your own game files, in your browser: Super Mario World, Zelda 3, Doom, Neo Geo, Another World, Tomb Raider, Wolfenstein 3D, VVVVVV, Tyrian, Prince of Persia, Flashback, Jazz Jackrabbit and EarthBound.",
+        "es": "Crea los archivos de datos que necesitan los ports a partir de tus propios archivos del juego, en tu navegador: Super Mario World, Zelda 3, Doom, Neo Geo, Another World, Tomb Raider, Wolfenstein 3D, VVVVVV, Tyrian, Prince of Persia, Flashback, Jazz Jackrabbit y EarthBound."
       }
     },
     {
@@ -804,12 +804,12 @@
       "asset": "EarthBound-*.zip",
       "data": "own",
       "extra": {
-        "url": "https://brianpugh.github.io/retro-go-sd-earthbound/",
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
         "label": "extractor"
       },
       "desc": {
-        "en": "Native C reimplementation of EarthBound (SNES), with saves and save states. Its page makes earthbound_assets.dat from your US ROM.",
-        "es": "Reimplementación nativa en C de EarthBound (SNES), con partidas y estados guardados. Su página crea earthbound_assets.dat a partir de tu ROM americana."
+        "en": "Native C reimplementation of EarthBound (SNES), with saves and save states. Needs earthbound_assets.dat, made from your US ROM.",
+        "es": "Reimplementación nativa en C de EarthBound (SNES), con partidas y estados guardados. Necesita earthbound_assets.dat, creado a partir de tu ROM americana."
       }
     }
   ]
