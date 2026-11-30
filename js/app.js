@@ -210,7 +210,7 @@ function renderFirmware() {
   $("fw-note").hidden = !v.pre;
 }
 
-const ORDER = { core: 0, homebrew: 1, tool: 2 };
+// (by name in every view: each card says what it is; the chips show one kind)
 function render() {
   if (!state.items.length) return;
   renderFirmware();
@@ -224,7 +224,7 @@ function render() {
     chip.querySelector("b").textContent = searched.filter((it) => inKind(it, k)).length;
   }
   const shown = searched.filter((it) => inKind(it, state.kind))
-    .sort((a, b) => ORDER[a.kind] - ORDER[b.kind] || a.name.localeCompare(b.name) || !!b.official - !!a.official);
+    .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }) || !!b.official - !!a.official);
   const grid = $("grid");
   grid.textContent = "";
   for (const it of shown) grid.append(card(it));
