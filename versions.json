@@ -156,6 +156,31 @@
     "sylverb/tgb-dual-retro-go-sd",
     "sylverb/zelda3-retro-go-sd"
   ],
+  "alfchk/Actionmax-retro-go-sd": {
+    "pre": null,
+    "release": {
+      "date": "2026-12-01",
+      "download": "https://github.com/alfchk/Actionmax-retro-go-sd/releases/download/v1.0.0/actionmax.bin",
+      "file": "actionmax.bin",
+      "info": {
+        "abi": 2,
+        "core": "Action Max",
+        "header": 3,
+        "systems": [
+          {
+            "dir": "actionmax",
+            "ext": [
+              "gwld"
+            ],
+            "name": "Action Max"
+          }
+        ]
+      },
+      "size": 5080,
+      "url": "https://github.com/alfchk/Actionmax-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
+    }
+  },
   "dadagm/GameWatchMusicPlayer": {
     "pre": null,
     "release": {
