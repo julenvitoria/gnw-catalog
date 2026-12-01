@@ -811,6 +811,18 @@
         "en": "Native C reimplementation of EarthBound (SNES), with saves and save states. Needs earthbound_assets.dat, made from your US ROM.",
         "es": "Reimplementación nativa en C de EarthBound (SNES), con partidas y estados guardados. Necesita earthbound_assets.dat, creado a partir de tu ROM americana."
       }
+    },
+    {
+      "repo": "alfchk/Actionmax-retro-go-sd",
+      "name": "Action Max",
+      "kind": "core",
+      "system": "Action Max (VHS)",
+      "asset": "actionmax.bin",
+      "data": "own",
+      "desc": {
+        "en": "Plays the 5 Action Max VHS light-gun games (1987) with the D-pad as the gun. Its tool converts the Daphne/Hypseus videos to .gwld (/roms/actionmax/).",
+        "es": "Juega a los 5 juegos de pistola de Action Max en VHS (1987), con la cruceta como pistola. Su herramienta convierte los vídeos de Daphne/Hypseus a .gwld (/roms/actionmax/)."
+      }
     }
   ]
 }
