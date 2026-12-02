@@ -42,3 +42,23 @@ with the repo's link.
 Plain HTML, CSS and JavaScript modules, no build step. To try it locally:
 `python3 -m http.server 8000`. The logo is made by `python3 tools/make_logo.py`.
 Languages live in `js/lang/` (one file each; missing texts fall back to English).
+
+## Maintenance: the half-hourly trigger
+
+GitHub delays or skips many scheduled runs of public repos (with `11,41 * * * *`
+it ran 1–3 times a day). So the versions workflow is triggered from outside by
+**cron-job.org** (julenvitoria's account, job "gnw-catalog versions", every 30
+minutes). The workflow's own schedule stays as a fallback.
+
+- Request: `POST https://api.github.com/repos/julenvitoria/gnw-catalog/actions/workflows/versions.yml/dispatches`
+  with the body `{"ref":"main"}` and the headers `Accept: application/vnd.github+json`,
+  `Content-Type: application/json` and `Authorization: Bearer <token>`. Answers 204.
+- Token: fine-grained "gnw-catalog cron" (GitHub → Settings → Developer settings
+  → Fine-grained tokens), for this repo only and with Actions read and write only.
+  No expiration.
+- If it stops working: cron-job.org emails when the job fails. Check its history;
+  a 401/403 is usually the token (make a new one like it and put it in the
+  `Authorization` header). GitHub has announced that its API version 2022-11-28 is
+  retired on 10 March 2028: if it fails from then on, add the `X-GitHub-Api-Version`
+  header with the current version
+  (https://docs.github.com/rest/about-the-rest-api/api-versions).

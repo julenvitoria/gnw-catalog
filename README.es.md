@@ -46,3 +46,24 @@ HTML, CSS y módulos de JavaScript tal cual, sin compilación. Para probarlo en
 local: `python3 -m http.server 8000`. El icono se genera con
 `python3 tools/make_logo.py`. Los idiomas están en `js/lang/` (uno por archivo;
 lo que falte sale en inglés).
+
+## Mantenimiento: el disparo cada media hora
+
+GitHub retrasa o se salta muchas de las ejecuciones programadas de los repos
+públicos (con `11,41 * * * *` hacía 1–3 al día). Por eso la Action de versiones
+la lanza desde fuera **cron-job.org** (cuenta de julenvitoria, tarea
+«gnw-catalog versions», cada 30 minutos). La programación del workflow se queda
+como respaldo.
+
+- Petición: `POST https://api.github.com/repos/julenvitoria/gnw-catalog/actions/workflows/versions.yml/dispatches`
+  con el cuerpo `{"ref":"main"}` y las cabeceras `Accept: application/vnd.github+json`,
+  `Content-Type: application/json` y `Authorization: Bearer <token>`. Responde 204.
+- Token: *fine-grained* «gnw-catalog cron» (GitHub → Settings → Developer
+  settings → Fine-grained tokens), solo para este repo y solo con Actions:
+  lectura y escritura. Sin caducidad.
+- Si deja de funcionar: cron-job.org avisa por correo cuando la tarea falla.
+  Mira su historial; un 401/403 suele ser el token (crea otro igual y cámbialo en
+  la cabecera `Authorization`). GitHub ha anunciado que la versión 2022-11-28 de
+  su API se retira el 10 de marzo de 2028: si a partir de entonces falla, añade
+  la cabecera `X-GitHub-Api-Version` con la versión actual
+  (https://docs.github.com/rest/about-the-rest-api/api-versions).
