@@ -76,8 +76,8 @@
       "system": "Web",
       "web": "https://julenvitoria.github.io/dos-gnw-imager/",
       "desc": {
-        "en": "Makes the disk images and .cfg files for DosAT and DosXT, in your browser. For DosAT it also installs games from CD (.iso or .cue/.bin) with their own installer.",
-        "es": "Crea las imágenes de disco y los .cfg de DosAT y DosXT, en tu navegador. Para DosAT también instala juegos desde CD (.iso o .cue/.bin) con su propio instalador."
+        "en": "Makes the disk images and .cfg files for DosAT and DosXT, in your browser, and gets the files back out of a disk image. For DosAT it also installs games from CD (.iso or .cue/.bin) with their own installer.",
+        "es": "Crea las imágenes de disco y los .cfg de DosAT y DosXT, en tu navegador, y saca los archivos de una imagen de disco. Para DosAT también instala juegos desde CD (.iso o .cue/.bin) con su propio instalador."
       }
     },
     {
