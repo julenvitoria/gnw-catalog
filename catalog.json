@@ -164,6 +164,16 @@
       }
     },
     {
+      "repo": "dadagm/GameWatchVideoPlayer",
+      "name": "G&W Video Player",
+      "kind": "homebrew",
+      "system": "App",
+      "desc": {
+        "en": "Video player for the /video folder. It plays .gvm files, made from any video with its tools/convert_video.py, resumes each video where you left it, and has two skins.",
+        "es": "Reproductor de vídeo de la carpeta /video. Reproduce archivos .gvm, que se crean desde cualquier vídeo con su tools/convert_video.py, retoma cada vídeo donde lo dejaste y tiene dos temas."
+      }
+    },
+    {
       "repo": "landsat77/sdbench-gnw",
       "name": "SD Bench",
       "kind": "homebrew",
