@@ -39,9 +39,9 @@
   "Macs75/gngeo-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-11-14",
-      "download": "https://github.com/Macs75/gngeo-retro-go-sd/releases/download/v0.0.7/gngeo-v0.0.7.zip",
-      "file": "gngeo-v0.0.7.zip",
+      "date": "2026-12-05",
+      "download": "https://github.com/Macs75/gngeo-retro-go-sd/releases/download/v0.0.8/gngeo-v0.0.8.zip",
+      "file": "gngeo-v0.0.8.zip",
       "info": {
         "abi": 2,
         "core": "Neo Geo",
@@ -58,9 +58,9 @@
           }
         ]
       },
-      "size": 149229,
-      "url": "https://github.com/Macs75/gngeo-retro-go-sd/releases/tag/v0.0.7",
-      "version": "v0.0.7"
+      "size": 149219,
+      "url": "https://github.com/Macs75/gngeo-retro-go-sd/releases/tag/v0.0.8",
+      "version": "v0.0.8"
     }
   },
   "Macs75/pico8_gnw_distro": {
