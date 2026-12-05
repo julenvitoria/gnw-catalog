@@ -184,23 +184,23 @@
   "dadagm/GameWatchMusicPlayer": {
     "pre": null,
     "release": {
-      "date": "2026-11-25",
-      "download": "https://github.com/dadagm/GameWatchMusicPlayer/releases/download/v1.0.2/MusicPlayer.bin",
+      "date": "2026-12-05",
+      "download": "https://github.com/dadagm/GameWatchMusicPlayer/releases/download/v1.0.3/MusicPlayer.bin",
       "file": "MusicPlayer.bin",
       "size": 157107,
-      "url": "https://github.com/dadagm/GameWatchMusicPlayer/releases/tag/v1.0.2",
-      "version": "v1.0.2"
+      "url": "https://github.com/dadagm/GameWatchMusicPlayer/releases/tag/v1.0.3",
+      "version": "v1.0.3"
     }
   },
   "dadagm/GameWatchVideoPlayer": {
     "pre": null,
     "release": {
       "date": "2026-12-05",
-      "download": "https://github.com/dadagm/GameWatchVideoPlayer/releases/download/v1.0.1/VideoPlayer.bin",
+      "download": "https://github.com/dadagm/GameWatchVideoPlayer/releases/download/v1.0.2/VideoPlayer.bin",
       "file": "VideoPlayer.bin",
       "size": 143632,
-      "url": "https://github.com/dadagm/GameWatchVideoPlayer/releases/tag/v1.0.1",
-      "version": "v1.0.1"
+      "url": "https://github.com/dadagm/GameWatchVideoPlayer/releases/tag/v1.0.2",
+      "version": "v1.0.2"
     }
   },
   "julenvitoria/DosAT-retro-go-sd": {
