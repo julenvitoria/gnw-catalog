@@ -13,9 +13,9 @@
   "Macs75/gba-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-11-22",
-      "download": "https://github.com/Macs75/gba-retro-go-sd/releases/download/v0.1.0/gba-v0.1.0.zip",
-      "file": "gba-v0.1.0.zip",
+      "date": "2026-12-07",
+      "download": "https://github.com/Macs75/gba-retro-go-sd/releases/download/v0.1.1/gba-v0.1.1.zip",
+      "file": "gba-v0.1.1.zip",
       "info": {
         "abi": 2,
         "core": "gpSP",
@@ -31,9 +31,9 @@
           }
         ]
       },
-      "size": 204087,
-      "url": "https://github.com/Macs75/gba-retro-go-sd/releases/tag/v0.1.0",
-      "version": "v0.1.0"
+      "size": 226640,
+      "url": "https://github.com/Macs75/gba-retro-go-sd/releases/tag/v0.1.1",
+      "version": "v0.1.1"
     }
   },
   "Macs75/gngeo-retro-go-sd": {
