@@ -174,6 +174,16 @@
       }
     },
     {
+      "repo": "dadagm/GameWatchEbook",
+      "name": "G&W Ebook Reader",
+      "kind": "homebrew",
+      "system": "App",
+      "desc": {
+        "en": "E-book reader for the /books folder: TXT (UTF-8) and EPUB, three text sizes, favourites, and each book reopens where you left it. Eight background styles.",
+        "es": "Lector de libros electrónicos de la carpeta /books: TXT (UTF-8) y EPUB, tres tamaños de letra, favoritos, y cada libro se abre donde lo dejaste. Ocho estilos de fondo."
+      }
+    },
+    {
       "repo": "landsat77/sdbench-gnw",
       "name": "SD Bench",
       "kind": "homebrew",
