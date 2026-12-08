@@ -29,7 +29,7 @@
       "name": "DosXT",
       "kind": "core",
       "system": "MS-DOS (PC XT, CGA/EGA)",
-      "asset": "dosxt.bin",
+      "asset": "dosxt-freedos.zip",
       "bios": {
         "dir": "dosxt",
         "files": [
