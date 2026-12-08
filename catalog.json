@@ -34,11 +34,12 @@
         "dir": "dosxt",
         "files": [
           "!BOOT.img"
-        ]
+        ],
+        "included": true
       },
       "desc": {
-        "en": "PC XT emulator (8088, CGA/EGA, AdLib) for older DOS games; boots your own MS-DOS.",
-        "es": "Emulador de PC XT (8088, CGA/EGA, AdLib) para juegos de DOS más antiguos; arranca tu propio MS-DOS."
+        "en": "PC XT emulator (8088, CGA/EGA, AdLib) for older DOS games; boots FreeDOS, included, or your own MS-DOS.",
+        "es": "Emulador de PC XT (8088, CGA/EGA, AdLib) para juegos de DOS más antiguos; arranca FreeDOS, incluido, o tu propio MS-DOS."
       },
       "extra": {
         "url": "https://julenvitoria.github.io/dos-gnw-imager/",
