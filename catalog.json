@@ -30,6 +30,12 @@
       "kind": "core",
       "system": "MS-DOS (PC XT, CGA/EGA)",
       "asset": "dosxt.bin",
+      "bios": {
+        "dir": "dosxt",
+        "files": [
+          "!BOOT.img"
+        ]
+      },
       "desc": {
         "en": "PC XT emulator (8088, CGA/EGA, AdLib) for older DOS games; boots your own MS-DOS.",
         "es": "Emulador de PC XT (8088, CGA/EGA, AdLib) para juegos de DOS más antiguos; arranca tu propio MS-DOS."
