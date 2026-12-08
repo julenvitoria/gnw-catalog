@@ -243,7 +243,7 @@
     "pre": null,
     "release": {
       "date": "2026-12-08",
-      "download": "https://github.com/julenvitoria/DosXT-retro-go-sd/releases/download/v1.0.2/dosxt-freedos.zip",
+      "download": "https://github.com/julenvitoria/DosXT-retro-go-sd/releases/download/v1.0.3/dosxt-freedos.zip",
       "file": "dosxt-freedos.zip",
       "info": {
         "abi": 2,
@@ -261,8 +261,8 @@
         ]
       },
       "size": 188308,
-      "url": "https://github.com/julenvitoria/DosXT-retro-go-sd/releases/tag/v1.0.2",
-      "version": "v1.0.2"
+      "url": "https://github.com/julenvitoria/DosXT-retro-go-sd/releases/tag/v1.0.3",
+      "version": "v1.0.3"
     }
   },
   "julenvitoria/cannonball-retro-go-sd": {
