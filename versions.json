@@ -878,9 +878,9 @@
   "sylverb/pce-go-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-10-17",
-      "download": "https://github.com/sylverb/pce-go-retro-go-sd/releases/download/v0.0.3/pce-v0.0.3.zip",
-      "file": "pce-v0.0.3.zip",
+      "date": "2026-12-09",
+      "download": "https://github.com/sylverb/pce-go-retro-go-sd/releases/download/v0.0.4/pce-v0.0.4.zip",
+      "file": "pce-v0.0.4.zip",
       "info": {
         "abi": 2,
         "core": "PCE-GO",
@@ -915,9 +915,9 @@
           }
         ]
       },
-      "size": 128107,
-      "url": "https://github.com/sylverb/pce-go-retro-go-sd/releases/tag/v0.0.3",
-      "version": "v0.0.3"
+      "size": 128206,
+      "url": "https://github.com/sylverb/pce-go-retro-go-sd/releases/tag/v0.0.4",
+      "version": "v0.0.4"
     }
   },
   "sylverb/pong-retro-go-sd": {
