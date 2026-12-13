@@ -159,12 +159,12 @@
   "alfchk/Actionmax-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-01",
-      "download": "https://github.com/alfchk/Actionmax-retro-go-sd/releases/download/v1.0.0/actionmax.bin",
+      "date": "2026-12-13",
+      "download": "https://github.com/alfchk/Actionmax-retro-go-sd/releases/download/v1.1.0/actionmax.bin",
       "file": "actionmax.bin",
       "info": {
         "abi": 2,
-        "core": "Action Max",
+        "core": "VHS (Action Max)",
         "header": 3,
         "systems": [
           {
@@ -172,13 +172,13 @@
             "ext": [
               "gwld"
             ],
-            "name": "Action Max"
+            "name": "VHS"
           }
         ]
       },
-      "size": 5080,
-      "url": "https://github.com/alfchk/Actionmax-retro-go-sd/releases/tag/v1.0.0",
-      "version": "v1.0.0"
+      "size": 129776,
+      "url": "https://github.com/alfchk/Actionmax-retro-go-sd/releases/tag/v1.1.0",
+      "version": "v1.1.0"
     }
   },
   "dadagm/GameWatchEbook": {
