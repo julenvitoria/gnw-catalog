@@ -841,14 +841,36 @@
     },
     {
       "repo": "alfchk/Actionmax-retro-go-sd",
-      "name": "Action Max",
+      "name": "VHS (Action Max)",
       "kind": "core",
-      "system": "Action Max (VHS)",
+      "system": "VHS interactive games",
       "asset": "actionmax.bin",
       "data": "own",
       "desc": {
-        "en": "Plays the 5 Action Max VHS light-gun games (1987) with the D-pad as the gun. Its tool converts the Daphne/Hypseus videos to .gwld (/roms/actionmax/).",
-        "es": "Juega a los 5 juegos de pistola de Action Max en VHS (1987), con la cruceta como pistola. Su herramienta convierte los vídeos de Daphne/Hypseus a .gwld (/roms/actionmax/)."
+        "en": "The interactive VHS games of the late 1980s: the 5 Action Max light-gun tapes (D-pad as the gun), and Captain Power and Video Driver in their Singe versions. Its tool converts the videos to .gwld (/roms/actionmax/).",
+        "es": "Los juegos interactivos en VHS de finales de los 80: las 5 cintas de pistola de Action Max (la cruceta hace de pistola), y Captain Power y Video Driver en sus versiones Singe. Su herramienta convierte los vídeos a .gwld (/roms/actionmax/)."
+      }
+    },
+    {
+      "repo": "alfchk/Laserdisc-retro-go-sd",
+      "name": "Laserdisc",
+      "kind": "core",
+      "system": "Laserdisc arcade",
+      "asset": "laserdisc.bin",
+      "data": "own",
+      "bios": {
+        "dir": "laserdisc",
+        "files": [
+          "<id>/"
+        ],
+        "when": {
+          "en": "games with arcade ROMs",
+          "es": "juegos con ROMs de recreativa"
+        }
+      },
+      "desc": {
+        "en": "Laserdisc arcade games: Dragon's Lair, Space Ace, Cliff Hanger, Firefox, Mad Dog McCree and the other Singe games… (45 playable). Its tool converts the videos to .gwld (/roms/laserdisc/).",
+        "es": "Juegos de recreativa en laserdisc: Dragon's Lair, Space Ace, Cliff Hanger, Firefox, Mad Dog McCree y los demás juegos Singe… (45 jugables). Su herramienta convierte los vídeos a .gwld (/roms/laserdisc/)."
       }
     }
   ]
