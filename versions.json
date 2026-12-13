@@ -181,6 +181,31 @@
       "version": "v1.1.0"
     }
   },
+  "alfchk/Laserdisc-retro-go-sd": {
+    "pre": null,
+    "release": {
+      "date": "2026-12-13",
+      "download": "https://github.com/alfchk/Laserdisc-retro-go-sd/releases/download/v1.0.0/laserdisc.bin",
+      "file": "laserdisc.bin",
+      "info": {
+        "abi": 2,
+        "core": "Laserdisc",
+        "header": 3,
+        "systems": [
+          {
+            "dir": "laserdisc",
+            "ext": [
+              "gwld"
+            ],
+            "name": "Laserdisc"
+          }
+        ]
+      },
+      "size": 271452,
+      "url": "https://github.com/alfchk/Laserdisc-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
+    }
+  },
   "dadagm/GameWatchEbook": {
     "pre": null,
     "release": {
