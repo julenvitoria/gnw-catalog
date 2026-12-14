@@ -852,6 +852,18 @@
       }
     },
     {
+      "repo": "julenvitoria/gmrunner-retro-go-sd",
+      "name": "GameMaker (gmrunner)",
+      "kind": "core",
+      "system": "GameMaker Studio 1.x",
+      "asset": "gmr.bin",
+      "data": "own",
+      "desc": {
+        "en": "Experimental: plays GameMaker Studio 1.x games (Spelunky Classic HD, Maldita Castilla, Super Crate Box…) from their own data.win. Its tools/gmr_prep.py turns the game into a .gmr pack (/roms/gmr/).",
+        "es": "Experimental: juega a juegos de GameMaker Studio 1.x (Spelunky Classic HD, Maldita Castilla, Super Crate Box…) a partir de su propio data.win. Su tools/gmr_prep.py convierte el juego en un paquete .gmr (/roms/gmr/)."
+      }
+    },
+    {
       "repo": "alfchk/Laserdisc-retro-go-sd",
       "name": "Laserdisc",
       "kind": "core",
