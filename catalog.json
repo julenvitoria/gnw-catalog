@@ -859,8 +859,8 @@
       "asset": "gmr.bin",
       "data": "own",
       "desc": {
-        "en": "Experimental: plays GameMaker Studio 1.x games (Spelunky Classic HD, Maldita Castilla, Super Crate Box…) from their own data.win. Its tools/gmr_prep.py turns the game into a .gmr pack (/roms/gmr/).",
-        "es": "Experimental: juega a juegos de GameMaker Studio 1.x (Spelunky Classic HD, Maldita Castilla, Super Crate Box…) a partir de su propio data.win. Su tools/gmr_prep.py convierte el juego en un paquete .gmr (/roms/gmr/)."
+        "en": "Plays GameMaker Studio 1.x games from their own data.win: Maldita Castilla at 60 fps, Spelunky Classic HD at 30, Super Crate Box at 50 on the console. Its gmr_prep.py (in the tools zip of each release) turns the game, as downloaded, into a .gmr pack (/roms/gmr/).",
+        "es": "Juega a juegos de GameMaker Studio 1.x a partir de su propio data.win: Maldita Castilla a 60 fps, Spelunky Classic HD a 30 y Super Crate Box a 50 en la consola. Su gmr_prep.py (en el zip de herramientas de cada release) convierte el juego, tal como se descarga, en un paquete .gmr (/roms/gmr/)."
       }
     },
     {
