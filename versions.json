@@ -805,9 +805,9 @@
   "sylverb/gngeo-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-10-04",
-      "download": "https://github.com/sylverb/gngeo-retro-go-sd/releases/download/v0.0.5/gngeo-v0.0.5.zip",
-      "file": "gngeo-v0.0.5.zip",
+      "date": "2026-12-15",
+      "download": "https://github.com/sylverb/gngeo-retro-go-sd/releases/download/v0.0.8/gngeo-v0.0.8.zip",
+      "file": "gngeo-v0.0.8.zip",
       "info": {
         "abi": 2,
         "core": "Neo Geo",
@@ -817,15 +817,16 @@
             "dir": "neogeo",
             "ext": [
               "zip",
-              "gno"
+              "gno",
+              "neo"
             ],
             "name": "Neo Geo"
           }
         ]
       },
-      "size": 108534,
-      "url": "https://github.com/sylverb/gngeo-retro-go-sd/releases/tag/v0.0.5",
-      "version": "v0.0.5"
+      "size": 149219,
+      "url": "https://github.com/sylverb/gngeo-retro-go-sd/releases/tag/v0.0.8",
+      "version": "v0.0.8"
     }
   },
   "sylverb/gwenesis-retro-go-sd": {
