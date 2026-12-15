@@ -779,9 +779,9 @@
   "sylverb/gba-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-08-21",
-      "download": "https://github.com/sylverb/gba-retro-go-sd/releases/download/v0.0.1/gba-v0.0.1.zip",
-      "file": "gba-v0.0.1.zip",
+      "date": "2026-12-15",
+      "download": "https://github.com/sylverb/gba-retro-go-sd/releases/download/v0.1.1/gba-v0.1.1.zip",
+      "file": "gba-v0.1.1.zip",
       "info": {
         "abi": 2,
         "core": "gpSP",
@@ -797,9 +797,9 @@
           }
         ]
       },
-      "size": 175608,
-      "url": "https://github.com/sylverb/gba-retro-go-sd/releases/tag/v0.0.1",
-      "version": "v0.0.1"
+      "size": 226640,
+      "url": "https://github.com/sylverb/gba-retro-go-sd/releases/tag/v0.1.1",
+      "version": "v0.1.1"
     }
   },
   "sylverb/gngeo-retro-go-sd": {
@@ -1087,9 +1087,9 @@
   "sylverb/snes-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-09-15",
-      "download": "https://github.com/sylverb/snes-retro-go-sd/releases/download/v0.0.5/snes-v0.0.5.zip",
-      "file": "snes-v0.0.5.zip",
+      "date": "2026-12-15",
+      "download": "https://github.com/sylverb/snes-retro-go-sd/releases/download/v0.0.10/snes-v0.0.10.zip",
+      "file": "snes-v0.0.10.zip",
       "info": {
         "abi": 2,
         "core": "lakesnes",
@@ -1107,9 +1107,9 @@
           }
         ]
       },
-      "size": 101617,
-      "url": "https://github.com/sylverb/snes-retro-go-sd/releases/tag/v0.0.5",
-      "version": "v0.0.5"
+      "size": 369305,
+      "url": "https://github.com/sylverb/snes-retro-go-sd/releases/tag/v0.0.10",
+      "version": "v0.0.10"
     }
   },
   "sylverb/stella2014-retro-go-sd": {
