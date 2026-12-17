@@ -290,6 +290,37 @@
       "version": "v1.0.3"
     }
   },
+  "julenvitoria/ESPectrum-retro-go-sd": {
+    "pre": null,
+    "release": {
+      "date": "2026-12-14",
+      "download": "https://github.com/julenvitoria/ESPectrum-retro-go-sd/releases/download/v0.2.1/espectrum-v0.2.1.zip",
+      "file": "espectrum-v0.2.1.zip",
+      "info": {
+        "abi": 2,
+        "core": "ESPectrum",
+        "header": 3,
+        "systems": [
+          {
+            "dir": "zxspectrum",
+            "ext": [
+              "z80",
+              "sna",
+              "tap",
+              "tzx",
+              "trd",
+              "scl",
+              "dsk"
+            ],
+            "name": "ZX Spectrum"
+          }
+        ]
+      },
+      "size": 233254,
+      "url": "https://github.com/julenvitoria/ESPectrum-retro-go-sd/releases/tag/v0.2.1",
+      "version": "v0.2.1"
+    }
+  },
   "julenvitoria/cannonball-retro-go-sd": {
     "pre": null,
     "release": {
