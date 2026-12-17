@@ -852,6 +852,24 @@
       }
     },
     {
+      "repo": "julenvitoria/ESPectrum-retro-go-sd",
+      "name": "ESPectrum",
+      "kind": "core",
+      "system": "ZX Spectrum",
+      "asset": "espectrum-*.zip",
+      "bios": {
+        "dir": "zxspectrum",
+        "files": [
+          "*.rom"
+        ],
+        "included": true
+      },
+      "desc": {
+        "en": "ZX Spectrum 48K, 128K, +2, +2A/+3 and Pentagon, on Eremus's ESPectrum emulator: .z80/.sna snapshots, .tap/.tzx tapes and .dsk/.trd disks, on-screen keyboard and save states. The release zip brings the Spectrum ROMs.",
+        "es": "ZX Spectrum 48K, 128K, +2, +2A/+3 y Pentagon, con el emulador ESPectrum de Eremus: instantáneas .z80/.sna, cintas .tap/.tzx y discos .dsk/.trd, teclado en pantalla y partidas guardadas. El zip de la release trae las ROM del Spectrum."
+      }
+    },
+    {
       "repo": "julenvitoria/megacd-retro-go-sd",
       "name": "Mega-CD",
       "kind": "core",
