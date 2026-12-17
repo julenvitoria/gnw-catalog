@@ -897,8 +897,12 @@
       "asset": "gmr.bin",
       "data": "own",
       "desc": {
-        "en": "Plays GameMaker Studio 1.x games from their own data.win: Maldita Castilla at 60 fps, Spelunky Classic HD at 30, Super Crate Box at 50 on the console. Its gmr_prep.py (in the tools zip of each release) turns the game, as downloaded, into a .gmr pack (/roms/gmr/).",
-        "es": "Juega a juegos de GameMaker Studio 1.x a partir de su propio data.win: Maldita Castilla a 60 fps, Spelunky Classic HD a 30 y Super Crate Box a 50 en la consola. Su gmr_prep.py (en el zip de herramientas de cada release) convierte el juego, tal como se descarga, en un paquete .gmr (/roms/gmr/)."
+        "en": "Plays GameMaker Studio 1.x games from their own data.win: Maldita Castilla at 60 fps, Spelunky Classic HD at 30, Super Crate Box at 50 on the console. The extractor page turns the game, as downloaded, into its .gmr pack and .keys (/roms/gmr/) in your browser; or gmr_prep.py, in the tools zip of each release.",
+        "es": "Juega a juegos de GameMaker Studio 1.x a partir de su propio data.win: Maldita Castilla a 60 fps, Spelunky Classic HD a 30 y Super Crate Box a 50 en la consola. La página del extractor convierte el juego, tal como se descarga, en su paquete .gmr y su .keys (/roms/gmr/) en tu navegador; o gmr_prep.py, en el zip de herramientas de cada release."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
