@@ -852,6 +852,26 @@
       }
     },
     {
+      "repo": "julenvitoria/megacd-retro-go-sd",
+      "name": "Mega-CD",
+      "kind": "core",
+      "system": "Mega-CD / Sega CD",
+      "asset": "megacd.bin",
+      "data": "own",
+      "bios": {
+        "dir": "megacd",
+        "files": [
+          "bios_CD_U.bin",
+          "bios_CD_E.bin",
+          "bios_CD_J.bin"
+        ]
+      },
+      "desc": {
+        "en": "Work in progress, but it plays: Sonic CD, Final Fight CD, Silpheed, SoulStar… at full speed. Games as .cue/.bin, .iso or small-block .chd in /roms/megacd/; saves, RAM cartridge and multi-disc games. Needs one Mega-CD BIOS (the disc's region, or another).",
+        "es": "En desarrollo, pero ya juega: Sonic CD, Final Fight CD, Silpheed, SoulStar… a velocidad completa. Juegos en .cue/.bin, .iso o .chd de bloques pequeños en /roms/megacd/; partidas guardadas, cartucho de RAM y juegos de varios discos. Necesita una BIOS de Mega-CD (la de la región del disco, u otra)."
+      }
+    },
+    {
       "repo": "julenvitoria/gmrunner-retro-go-sd",
       "name": "GameMaker (gmrunner)",
       "kind": "core",
