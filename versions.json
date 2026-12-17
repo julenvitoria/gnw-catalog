@@ -337,6 +337,33 @@
       "version": "v0.2.0"
     }
   },
+  "julenvitoria/megacd-retro-go-sd": {
+    "pre": null,
+    "release": {
+      "date": "2026-12-16",
+      "download": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/download/v0.3.0/megacd.bin",
+      "file": "megacd.bin",
+      "info": {
+        "abi": 2,
+        "core": "Mega-CD",
+        "header": 3,
+        "systems": [
+          {
+            "dir": "megacd",
+            "ext": [
+              "cue",
+              "iso",
+              "chd"
+            ],
+            "name": "Sega Mega-CD"
+          }
+        ]
+      },
+      "size": 733216,
+      "url": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/tag/v0.3.0",
+      "version": "v0.3.0"
+    }
+  },
   "julenvitoria/scummvm-retro-go-sd": {
     "pre": null,
     "release": {
