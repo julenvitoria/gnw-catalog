@@ -926,6 +926,18 @@
         "en": "Laserdisc arcade games: Dragon's Lair, Space Ace, Cliff Hanger, Firefox, Mad Dog McCree and the other Singe games… (45 playable). Its tool converts the videos to .gwld (/roms/laserdisc/).",
         "es": "Juegos de recreativa en laserdisc: Dragon's Lair, Space Ace, Cliff Hanger, Firefox, Mad Dog McCree y los demás juegos Singe… (45 jugables). Su herramienta convierte los vídeos a .gwld (/roms/laserdisc/)."
       }
+    },
+    {
+      "repo": "alfchk/vb-retro-go-sd",
+      "name": "Virtual Boy",
+      "kind": "core",
+      "system": "Nintendo Virtual Boy",
+      "asset": "vb.bin",
+      "data": "own",
+      "desc": {
+        "en": "Beetle VB (Mednafen) with a V810 recompiler: the 26 games tested run at full speed. Games as .vb in /roms/vb/, no BIOS needed. The left eye in red, scaled to 320 pixels wide; saves in /data/vb/ and Retro-Go states. The right D-pad is not mapped yet.",
+        "es": "Beetle VB (Mednafen) con un recompilador de V810: los 26 juegos probados van a velocidad completa. Juegos en .vb en /roms/vb/, sin BIOS. El ojo izquierdo en rojo, escalado a 320 píxeles de ancho; partidas guardadas en /data/vb/ y estados de Retro-Go. La cruceta derecha aún no está asignada."
+      }
     }
   ]
 }
