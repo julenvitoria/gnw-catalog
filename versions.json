@@ -209,8 +209,8 @@
   "alfchk/vb-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-18",
-      "download": "https://github.com/alfchk/vb-retro-go-sd/releases/download/v1.0.0/vb.bin",
+      "date": "2026-12-19",
+      "download": "https://github.com/alfchk/vb-retro-go-sd/releases/download/v1.0.1/vb.bin",
       "file": "vb.bin",
       "info": {
         "abi": 2,
@@ -228,8 +228,8 @@
         ]
       },
       "size": 87590,
-      "url": "https://github.com/alfchk/vb-retro-go-sd/releases/tag/v1.0.0",
-      "version": "v1.0.0"
+      "url": "https://github.com/alfchk/vb-retro-go-sd/releases/tag/v1.0.1",
+      "version": "v1.0.1"
     }
   },
   "dadagm/GameWatchEbook": {
@@ -441,7 +441,7 @@
           }
         ]
       },
-      "size": 20225087,
+      "size": 20226316,
       "url": "https://github.com/julenvitoria/scummvm-retro-go-sd/releases/tag/v1.0.2",
       "version": "v1.0.2"
     }
