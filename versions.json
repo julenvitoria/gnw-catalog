@@ -206,6 +206,32 @@
       "version": "v1.0.0"
     }
   },
+  "alfchk/vb-retro-go-sd": {
+    "pre": null,
+    "release": {
+      "date": "2026-12-18",
+      "download": "https://github.com/alfchk/vb-retro-go-sd/releases/download/v1.0.0/vb.bin",
+      "file": "vb.bin",
+      "info": {
+        "abi": 2,
+        "core": "Virtual Boy",
+        "header": 3,
+        "systems": [
+          {
+            "dir": "vb",
+            "ext": [
+              "vb",
+              "vboy"
+            ],
+            "name": "Nintendo Virtual Boy"
+          }
+        ]
+      },
+      "size": 87590,
+      "url": "https://github.com/alfchk/vb-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
+    }
+  },
   "dadagm/GameWatchEbook": {
     "pre": null,
     "release": {
