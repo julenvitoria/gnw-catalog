@@ -913,8 +913,12 @@
       "asset": "tic80.bin",
       "data": "own",
       "desc": {
-        "en": "TIC-80's own engine (drawing, sound chip, Lua): of 122 carts tried on the console all start and 85 run at 60 fps. Lua, Fennel and MoonScript carts, prepared on a PC with tic_prep.py (in the tools zip of each release) into /roms/tic80/; mouse carts get a pointer on the D-pad; saves in /data/tic80/.",
-        "es": "El propio motor de TIC-80 (dibujo, chip de sonido, Lua): de 122 cartuchos probados en la consola arrancan todos y 85 van a 60 fps. Cartuchos de Lua, Fennel y MoonScript, preparados en un PC con tic_prep.py (en el zip de herramientas de cada release) en /roms/tic80/; los de ratón tienen un puntero en la cruceta; partidas guardadas en /data/tic80/."
+        "en": "TIC-80's own engine (drawing, sound chip, Lua): of 122 carts tried on the console all start and 85 run at 60 fps. Lua, Fennel and MoonScript carts, prepared into /roms/tic80/ by the extractor page in your browser, or on a PC with tic_prep.py (in the tools zip of each release); mouse carts get a pointer on the D-pad; saves in /data/tic80/.",
+        "es": "El propio motor de TIC-80 (dibujo, chip de sonido, Lua): de 122 cartuchos probados en la consola arrancan todos y 85 van a 60 fps. Cartuchos de Lua, Fennel y MoonScript, preparados en /roms/tic80/ con la página del extractor en tu navegador, o en un PC con tic_prep.py (en el zip de herramientas de cada release); los de ratón tienen un puntero en la cruceta; partidas guardadas en /data/tic80/."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
