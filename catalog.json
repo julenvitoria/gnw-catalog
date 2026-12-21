@@ -906,6 +906,18 @@
       }
     },
     {
+      "repo": "julenvitoria/tic80-retro-go-sd",
+      "name": "TIC-80",
+      "kind": "core",
+      "system": "TIC-80 fantasy console",
+      "asset": "tic80.bin",
+      "data": "own",
+      "desc": {
+        "en": "TIC-80's own engine (drawing, sound chip, Lua): of 122 carts tried on the console all start and 85 run at 60 fps. Lua, Fennel and MoonScript carts, prepared on a PC with tic_prep.py (in the tools zip of each release) into /roms/tic80/; mouse carts get a pointer on the D-pad; saves in /data/tic80/.",
+        "es": "El propio motor de TIC-80 (dibujo, chip de sonido, Lua): de 122 cartuchos probados en la consola arrancan todos y 85 van a 60 fps. Cartuchos de Lua, Fennel y MoonScript, preparados en un PC con tic_prep.py (en el zip de herramientas de cada release) en /roms/tic80/; los de ratón tienen un puntero en la cruceta; partidas guardadas en /data/tic80/."
+      }
+    },
+    {
       "repo": "alfchk/Laserdisc-retro-go-sd",
       "name": "Laserdisc",
       "kind": "core",
