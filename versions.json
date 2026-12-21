@@ -446,6 +446,31 @@
       "version": "v1.0.3"
     }
   },
+  "julenvitoria/tic80-retro-go-sd": {
+    "pre": null,
+    "release": {
+      "date": "2026-12-19",
+      "download": "https://github.com/julenvitoria/tic80-retro-go-sd/releases/download/v0.2.1/tic80.bin",
+      "file": "tic80.bin",
+      "info": {
+        "abi": 2,
+        "core": "TIC-80",
+        "header": 3,
+        "systems": [
+          {
+            "dir": "tic80",
+            "ext": [
+              "tic"
+            ],
+            "name": "TIC-80"
+          }
+        ]
+      },
+      "size": 214854,
+      "url": "https://github.com/julenvitoria/tic80-retro-go-sd/releases/tag/v0.2.1",
+      "version": "v0.2.1"
+    }
+  },
   "landsat77/another-world-gnw": {
     "pre": null,
     "release": {
