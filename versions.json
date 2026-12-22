@@ -398,10 +398,25 @@
     "pre": null,
     "release": {
       "date": "2026-12-22",
-      "download": null,
-      "file": null,
-      "info": null,
-      "size": null,
+      "download": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/download/v0.3.4/megacd.bin",
+      "file": "megacd.bin",
+      "info": {
+        "abi": 2,
+        "core": "Mega-CD",
+        "header": 3,
+        "systems": [
+          {
+            "dir": "megacd",
+            "ext": [
+              "cue",
+              "iso",
+              "chd"
+            ],
+            "name": "Sega Mega-CD"
+          }
+        ]
+      },
+      "size": 735776,
       "url": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/tag/v0.3.4",
       "version": "v0.3.4"
     }
