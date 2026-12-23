@@ -128,8 +128,12 @@
     }
   },
   "_installer": [
+    "alfchk/vb-retro-go-sd",
+    "julenvitoria/ESPectrum-retro-go-sd",
+    "julenvitoria/filemanager-retro-go-sd",
+    "julenvitoria/megacd-retro-go-sd",
+    "julenvitoria/tic80-retro-go-sd",
     "sylverb/LCD-Game-Emulator-retro-go-sd",
-    "sylverb/NXEngine-retro-go-sd",
     "sylverb/PokeMini-retro-go-sd",
     "sylverb/SMSPlusGX-retro-go-sd",
     "sylverb/blueMSX-retro-go-sd",
@@ -141,20 +145,15 @@
     "sylverb/gngeo-retro-go-sd",
     "sylverb/gwenesis-retro-go-sd",
     "sylverb/lynx-retro-go-sd",
-    "sylverb/mine-sweeper-retro-go-sd",
     "sylverb/o2em-retro-go-sd",
+    "sylverb/oswan-retro-go-sd",
     "sylverb/pce-go-retro-go-sd",
-    "sylverb/pong-retro-go-sd",
     "sylverb/potator-retro-go-sd",
     "sylverb/prosystem-retro-go-sd",
     "sylverb/race-retro-go-sd",
-    "sylverb/smw-retro-go-sd",
-    "sylverb/snake-retro-go-sd",
     "sylverb/snes-retro-go-sd",
     "sylverb/stella2014-retro-go-sd",
-    "sylverb/tama-retro-go-sd",
-    "sylverb/tgb-dual-retro-go-sd",
-    "sylverb/zelda3-retro-go-sd"
+    "sylverb/tgb-dual-retro-go-sd"
   ],
   "alfchk/Actionmax-retro-go-sd": {
     "pre": null,
@@ -628,9 +627,9 @@
   "sylverb/LCD-Game-Emulator-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-09-25",
-      "download": "https://github.com/sylverb/LCD-Game-Emulator-retro-go-sd/releases/download/v0.0.3/LCD-Game-Emulator-v0.0.3.zip",
-      "file": "LCD-Game-Emulator-v0.0.3.zip",
+      "date": "2026-12-23",
+      "download": "https://github.com/sylverb/LCD-Game-Emulator-retro-go-sd/releases/download/v1.0.0/LCD-Game-Emulator-v1.0.0.zip",
+      "file": "LCD-Game-Emulator-v1.0.0.zip",
       "info": {
         "abi": 2,
         "core": "LCD-Game-Emulator",
@@ -645,9 +644,9 @@
           }
         ]
       },
-      "size": 13837,
-      "url": "https://github.com/sylverb/LCD-Game-Emulator-retro-go-sd/releases/tag/v0.0.3",
-      "version": "v0.0.3"
+      "size": 13838,
+      "url": "https://github.com/sylverb/LCD-Game-Emulator-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
     }
   },
   "sylverb/NXEngine-retro-go-sd": {
