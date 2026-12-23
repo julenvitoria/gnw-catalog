@@ -1033,7 +1033,29 @@
   },
   "sylverb/oswan-retro-go-sd": {
     "pre": null,
-    "release": null
+    "release": {
+      "date": "2026-12-23",
+      "download": "https://github.com/sylverb/oswan-retro-go-sd/releases/download/v0.0.1/oswan-v0.0.1.zip",
+      "file": "oswan-v0.0.1.zip",
+      "info": {
+        "abi": 2,
+        "core": "Oswan",
+        "header": 3,
+        "systems": [
+          {
+            "dir": "wswan",
+            "ext": [
+              "ws",
+              "wsc"
+            ],
+            "name": "WonderSwan"
+          }
+        ]
+      },
+      "size": 36713,
+      "url": "https://github.com/sylverb/oswan-retro-go-sd/releases/tag/v0.0.1",
+      "version": "v0.0.1"
+    }
   },
   "sylverb/pce-go-retro-go-sd": {
     "pre": null,
