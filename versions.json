@@ -1196,9 +1196,9 @@
   "sylverb/snes-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-15",
-      "download": "https://github.com/sylverb/snes-retro-go-sd/releases/download/v0.0.10/snes-v0.0.10.zip",
-      "file": "snes-v0.0.10.zip",
+      "date": "2026-12-23",
+      "download": "https://github.com/sylverb/snes-retro-go-sd/releases/download/v1.0.0/snes-v1.0.0.zip",
+      "file": "snes-v1.0.0.zip",
       "info": {
         "abi": 2,
         "core": "lakesnes",
@@ -1216,9 +1216,9 @@
           }
         ]
       },
-      "size": 369305,
-      "url": "https://github.com/sylverb/snes-retro-go-sd/releases/tag/v0.0.10",
-      "version": "v0.0.10"
+      "size": 369790,
+      "url": "https://github.com/sylverb/snes-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
     }
   },
   "sylverb/stella2014-retro-go-sd": {
