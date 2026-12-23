@@ -735,9 +735,9 @@
   "sylverb/blueMSX-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-09-15",
-      "download": "https://github.com/sylverb/blueMSX-retro-go-sd/releases/download/v0.0.1/blueMSX-v0.0.1.zip",
-      "file": "blueMSX-v0.0.1.zip",
+      "date": "2026-12-23",
+      "download": "https://github.com/sylverb/blueMSX-retro-go-sd/releases/download/v1.0.0/blueMSX-v1.0.0.zip",
+      "file": "blueMSX-v1.0.0.zip",
       "info": {
         "abi": 2,
         "core": "blueMSX",
@@ -758,9 +758,9 @@
           }
         ]
       },
-      "size": 352696,
-      "url": "https://github.com/sylverb/blueMSX-retro-go-sd/releases/tag/v0.0.1",
-      "version": "v0.0.1"
+      "size": 352709,
+      "url": "https://github.com/sylverb/blueMSX-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
     }
   },
   "sylverb/caprice32-retro-go-sd": {
@@ -914,9 +914,9 @@
   "sylverb/gngeo-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-15",
-      "download": "https://github.com/sylverb/gngeo-retro-go-sd/releases/download/v0.0.8/gngeo-v0.0.8.zip",
-      "file": "gngeo-v0.0.8.zip",
+      "date": "2026-12-23",
+      "download": "https://github.com/sylverb/gngeo-retro-go-sd/releases/download/v1.0.0/gngeo-v1.0.0.zip",
+      "file": "gngeo-v1.0.0.zip",
       "info": {
         "abi": 2,
         "core": "Neo Geo",
@@ -934,8 +934,8 @@
         ]
       },
       "size": 149219,
-      "url": "https://github.com/sylverb/gngeo-retro-go-sd/releases/tag/v0.0.8",
-      "version": "v0.0.8"
+      "url": "https://github.com/sylverb/gngeo-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
     }
   },
   "sylverb/gwenesis-retro-go-sd": {
