@@ -360,12 +360,12 @@
   "julenvitoria/filemanager-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-11-27",
-      "download": "https://github.com/julenvitoria/filemanager-retro-go-sd/releases/download/v1.2.1/FileManager.bin",
+      "date": "2026-12-23",
+      "download": "https://github.com/julenvitoria/filemanager-retro-go-sd/releases/download/v1.3.0/FileManager.bin",
       "file": "FileManager.bin",
-      "size": 124348,
-      "url": "https://github.com/julenvitoria/filemanager-retro-go-sd/releases/tag/v1.2.1",
-      "version": "v1.2.1"
+      "size": 125224,
+      "url": "https://github.com/julenvitoria/filemanager-retro-go-sd/releases/tag/v1.3.0",
+      "version": "v1.3.0"
     }
   },
   "julenvitoria/gmrunner-retro-go-sd": {
