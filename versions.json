@@ -839,9 +839,9 @@
   "sylverb/fceumm-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-10-03",
-      "download": "https://github.com/sylverb/fceumm-retro-go-sd/releases/download/v0.0.6/fceumm-v0.0.6.zip",
-      "file": "fceumm-v0.0.6.zip",
+      "date": "2026-12-23",
+      "download": "https://github.com/sylverb/fceumm-retro-go-sd/releases/download/v1.0.0/fceumm-v1.0.0.zip",
+      "file": "fceumm-v1.0.0.zip",
       "info": {
         "abi": 2,
         "core": "FCEUmm",
@@ -862,9 +862,9 @@
           }
         ]
       },
-      "size": 196610,
-      "url": "https://github.com/sylverb/fceumm-retro-go-sd/releases/tag/v0.0.6",
-      "version": "v0.0.6"
+      "size": 196766,
+      "url": "https://github.com/sylverb/fceumm-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
     }
   },
   "sylverb/game-and-watch-retro-go-sd": {
@@ -888,9 +888,9 @@
   "sylverb/gba-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-15",
-      "download": "https://github.com/sylverb/gba-retro-go-sd/releases/download/v0.1.1/gba-v0.1.1.zip",
-      "file": "gba-v0.1.1.zip",
+      "date": "2026-12-23",
+      "download": "https://github.com/sylverb/gba-retro-go-sd/releases/download/v1.0.0/gba-v1.0.0.zip",
+      "file": "gba-v1.0.0.zip",
       "info": {
         "abi": 2,
         "core": "gpSP",
@@ -906,9 +906,9 @@
           }
         ]
       },
-      "size": 226640,
-      "url": "https://github.com/sylverb/gba-retro-go-sd/releases/tag/v0.1.1",
-      "version": "v0.1.1"
+      "size": 226639,
+      "url": "https://github.com/sylverb/gba-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
     }
   },
   "sylverb/gngeo-retro-go-sd": {
@@ -1038,9 +1038,9 @@
   "sylverb/pce-go-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-09",
-      "download": "https://github.com/sylverb/pce-go-retro-go-sd/releases/download/v0.0.4/pce-v0.0.4.zip",
-      "file": "pce-v0.0.4.zip",
+      "date": "2026-12-23",
+      "download": "https://github.com/sylverb/pce-go-retro-go-sd/releases/download/v1.0.0/pce-v1.0.0.zip",
+      "file": "pce-v1.0.0.zip",
       "info": {
         "abi": 2,
         "core": "PCE-GO",
@@ -1075,9 +1075,9 @@
           }
         ]
       },
-      "size": 128206,
-      "url": "https://github.com/sylverb/pce-go-retro-go-sd/releases/tag/v0.0.4",
-      "version": "v0.0.4"
+      "size": 128207,
+      "url": "https://github.com/sylverb/pce-go-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
     }
   },
   "sylverb/pong-retro-go-sd": {
@@ -1196,9 +1196,9 @@
   "sylverb/snes-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-15",
-      "download": "https://github.com/sylverb/snes-retro-go-sd/releases/download/v0.0.10/snes-v0.0.10.zip",
-      "file": "snes-v0.0.10.zip",
+      "date": "2026-12-23",
+      "download": "https://github.com/sylverb/snes-retro-go-sd/releases/download/v1.0.0/snes-v1.0.0.zip",
+      "file": "snes-v1.0.0.zip",
       "info": {
         "abi": 2,
         "core": "lakesnes",
@@ -1216,9 +1216,9 @@
           }
         ]
       },
-      "size": 369305,
-      "url": "https://github.com/sylverb/snes-retro-go-sd/releases/tag/v0.0.10",
-      "version": "v0.0.10"
+      "size": 369253,
+      "url": "https://github.com/sylverb/snes-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
     }
   },
   "sylverb/stella2014-retro-go-sd": {
