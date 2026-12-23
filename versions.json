@@ -1261,9 +1261,9 @@
   "sylverb/tgb-dual-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-10-10",
-      "download": "https://github.com/sylverb/tgb-dual-retro-go-sd/releases/download/v0.0.5/tgbdual-v0.0.5.zip",
-      "file": "tgbdual-v0.0.5.zip",
+      "date": "2026-12-23",
+      "download": "https://github.com/sylverb/tgb-dual-retro-go-sd/releases/download/v1.0.0/tgbdual-v1.0.0.zip",
+      "file": "tgbdual-v1.0.0.zip",
       "info": {
         "abi": 2,
         "core": "TGB Dual",
@@ -1287,9 +1287,9 @@
           }
         ]
       },
-      "size": 32572,
-      "url": "https://github.com/sylverb/tgb-dual-retro-go-sd/releases/tag/v0.0.5",
-      "version": "v0.0.5"
+      "size": 34396,
+      "url": "https://github.com/sylverb/tgb-dual-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
     }
   },
   "sylverb/zelda3-retro-go-sd": {
