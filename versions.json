@@ -423,9 +423,9 @@
   "julenvitoria/scummvm-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-19",
-      "download": "https://github.com/julenvitoria/scummvm-retro-go-sd/releases/download/v1.0.3/scummvm-retro-go-sd-v1.0.3.zip",
-      "file": "scummvm-retro-go-sd-v1.0.3.zip",
+      "date": "2026-12-23",
+      "download": "https://github.com/julenvitoria/scummvm-retro-go-sd/releases/download/v1.0.4/scummvm-retro-go-sd-v1.0.4.zip",
+      "file": "scummvm-retro-go-sd-v1.0.4.zip",
       "info": {
         "abi": 2,
         "core": "ScummVM (LucasArts)",
@@ -440,9 +440,9 @@
           }
         ]
       },
-      "size": 20225087,
-      "url": "https://github.com/julenvitoria/scummvm-retro-go-sd/releases/tag/v1.0.3",
-      "version": "v1.0.3"
+      "size": 20238881,
+      "url": "https://github.com/julenvitoria/scummvm-retro-go-sd/releases/tag/v1.0.4",
+      "version": "v1.0.4"
     }
   },
   "julenvitoria/tic80-retro-go-sd": {
