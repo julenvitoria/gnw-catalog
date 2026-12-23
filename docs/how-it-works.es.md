@@ -9,7 +9,8 @@
   se abre en lugar de una descarga), `upstream` (en un fork: el repo original,
   cuya versión se muestra al lado) y `data` (`own` = necesita los archivos del
   juego original, `free` = necesita archivos gratuitos) y `bios`
-  (`{dir, files, optional, included, when}`) y `official` (los que sylverb
+  (`{dir, files, optional, included, when, about}`; `about`: por archivo,
+  `{what, size, when}`, cada uno en su línea) y `official` (los que sylverb
   cita en el README del firmware; «en el instalador» se lee del
   `packages.list` de installer-retro-go-sd). La ficha `firmware`
   de arriba se muestra como un panel aparte.

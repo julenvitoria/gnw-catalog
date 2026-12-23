@@ -93,6 +93,7 @@
 .item__card { margin: 2px 0 0; padding: 7px 9px; border-radius: 8px; background: var(--bg-input); border: 1px solid var(--border); font-size: 12.5px; }
 .item__card p { margin: 0; overflow-wrap: anywhere; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; color: var(--text-muted); }
 .item__card p + p { margin-top: 3px; }
+.item__card p.item__biosfile { margin-top: 1px; padding-left: 12px; }
 .item__card b { color: var(--text); font-family: inherit; }
 .badges { display: flex; gap: 5px; flex: none; }
 .badge--official { background: rgba(231, 205, 120, .16); color: var(--gw-cream); }

@@ -935,11 +935,17 @@
           "kernal.rom",
           "chargen.rom",
           "1541.rom"
-        ]
+        ],
+        "about": {
+          "basic.rom": {"what": {"en": "BASIC", "es": "BASIC"}, "size": 8192, "when": {"en": "always", "es": "siempre"}},
+          "kernal.rom": {"what": {"en": "KERNAL (the system)", "es": "KERNAL (el sistema)"}, "size": 8192, "when": {"en": "always", "es": "siempre"}},
+          "chargen.rom": {"what": {"en": "character set", "es": "letras"}, "size": 4096, "when": {"en": "always", "es": "siempre"}},
+          "1541.rom": {"what": {"en": "1541 disk drive", "es": "disquetera 1541"}, "size": 16384, "when": {"en": "only for disks (.d64, .g64, .d71)", "es": "solo para discos (.d64, .g64, .d71)"}}
+        }
       },
       "desc": {
-        "en": "esp32cbm, exact to the cycle with a real 1541 drive: fast loaders and most copy protections work. Disks, programs, cartridges and tapes (.d64 .g64 .d71 .prg .t64 .crt .tap in /roms/c64/) start by themselves at the PAL C64's speed, with sound; on-screen keyboard, fast loading, save states. Needs the C64's ROMs (1541.rom only for disks): the extractor page checks yours and names them.",
-        "es": "esp32cbm, exacto al ciclo y con una unidad 1541 real: los cargadores rápidos y la mayoría de protecciones funcionan. Discos, programas, cartuchos y cintas (.d64 .g64 .d71 .prg .t64 .crt .tap en /roms/c64/) arrancan solos a la velocidad del C64 PAL, con sonido; teclado en pantalla, carga rápida y estados guardados. Necesita las ROM del C64 (1541.rom solo para discos): la página del extractor comprueba las tuyas y les pone su nombre."
+        "en": "esp32cbm, exact to the cycle with a real 1541 drive: fast loaders and most copy protections work. Disks, programs, cartridges and tapes (.d64 .g64 .d71 .prg .t64 .crt .tap in /roms/c64/) start by themselves at the PAL C64's speed, with sound; on-screen keyboard, fast loading, save states. Needs the C64's ROMs: the extractor page checks yours and names them.",
+        "es": "esp32cbm, exacto al ciclo y con una unidad 1541 real: los cargadores rápidos y la mayoría de protecciones funcionan. Discos, programas, cartuchos y cintas (.d64 .g64 .d71 .prg .t64 .crt .tap en /roms/c64/) arrancan solos a la velocidad del C64 PAL, con sonido; teclado en pantalla, carga rápida y estados guardados. Necesita las ROM del C64: la página del extractor comprueba las tuyas y les pone su nombre."
       },
       "extra": {
         "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",

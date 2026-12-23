@@ -8,7 +8,8 @@
   release file to offer) or `web` (a page to open instead of a download),
   `upstream` (for a fork: the original repo, whose version is shown beside it)
   and `data` (`own` = needs the original game's files, `free` = needs free
-  game files), `bios` (`{dir, files, optional, included, when}`) and `official` (listed
+  game files), `bios` (`{dir, files, optional, included, when, about}`; `about`: per file,
+  `{what, size, when}`, shown a line each) and `official` (listed
   by sylverb in the firmware's README; "in the installer" is read from
   installer-retro-go-sd's `packages.list`). The `firmware` entry at the top is shown as its own panel.
 - `.github/workflows/versions.yml` runs every 30 minutes (and whenever

@@ -115,8 +115,23 @@ function card(it) {
       const b = it.bios;
       let label = t(b.included ? "bios_inc" : b.optional ? "bios_opt" : "bios");
       if (b.when) label += ` (${desc({ desc: b.when })})`;
-      p.append(el("b", "", label), " · ", b.files.length === 1 ? dir + b.files[0] : `${dir} → ${b.files.join(", ")}`);
-      box.append(p);
+      if (b.about) {
+        // each file on a line of its own: what it is, its size, and when it is needed
+        p.append(el("b", "", label), " · ", dir);
+        box.append(p);
+        for (const f of b.files) {
+          const a = b.about[f] || {}, bits = [];
+          if (a.what) bits.push(desc({ desc: a.what }));
+          if (a.size) bits.push(fmtSize(a.size));
+          if (a.when) bits.push(desc({ desc: a.when }));
+          const q = el("p", "item__biosfile");
+          q.append(el("b", "", f), bits.length ? ` · ${bits.join(" · ")}` : "");
+          box.append(q);
+        }
+      } else {
+        p.append(el("b", "", label), " · ", b.files.length === 1 ? dir + b.files[0] : `${dir} → ${b.files.join(", ")}`);
+        box.append(p);
+      }
     }
     c.append(box);
   }
