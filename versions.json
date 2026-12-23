@@ -941,9 +941,9 @@
   "sylverb/gwenesis-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-09-25",
-      "download": "https://github.com/sylverb/gwenesis-retro-go-sd/releases/download/v0.0.2/gwenesis-v0.0.2.zip",
-      "file": "gwenesis-v0.0.2.zip",
+      "date": "2026-12-23",
+      "download": "https://github.com/sylverb/gwenesis-retro-go-sd/releases/download/v1.0.0/gwenesis-v1.0.0.zip",
+      "file": "gwenesis-v1.0.0.zip",
       "info": {
         "abi": 2,
         "core": "Gwenesis",
@@ -960,9 +960,9 @@
           }
         ]
       },
-      "size": 101411,
-      "url": "https://github.com/sylverb/gwenesis-retro-go-sd/releases/tag/v0.0.2",
-      "version": "v0.0.2"
+      "size": 104997,
+      "url": "https://github.com/sylverb/gwenesis-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
     }
   },
   "sylverb/lynx-retro-go-sd": {
@@ -1094,9 +1094,9 @@
   "sylverb/potator-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-09-06",
-      "download": "https://github.com/sylverb/potator-retro-go-sd/releases/download/v0.0.1/potator-v0.0.1.zip",
-      "file": "potator-v0.0.1.zip",
+      "date": "2026-12-23",
+      "download": "https://github.com/sylverb/potator-retro-go-sd/releases/download/v1.0.0/potator-v1.0.0.zip",
+      "file": "potator-v1.0.0.zip",
       "info": {
         "abi": 2,
         "core": "Potator",
@@ -1113,9 +1113,9 @@
           }
         ]
       },
-      "size": 11481,
-      "url": "https://github.com/sylverb/potator-retro-go-sd/releases/tag/v0.0.1",
-      "version": "v0.0.1"
+      "size": 11490,
+      "url": "https://github.com/sylverb/potator-retro-go-sd/releases/tag/v1.0.0",
+      "version": "v1.0.0"
     }
   },
   "sylverb/prosystem-retro-go-sd": {
