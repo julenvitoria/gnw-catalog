@@ -346,6 +346,37 @@
       "version": "v0.2.1"
     }
   },
+  "julenvitoria/c64-retro-go-sd": {
+    "pre": null,
+    "release": {
+      "date": "2026-12-23",
+      "download": "https://github.com/julenvitoria/c64-retro-go-sd/releases/download/v0.1.7/c64.bin",
+      "file": "c64.bin",
+      "info": {
+        "abi": 2,
+        "core": "C64",
+        "header": 3,
+        "systems": [
+          {
+            "dir": "c64",
+            "ext": [
+              "d64",
+              "g64",
+              "d71",
+              "prg",
+              "t64",
+              "crt",
+              "tap"
+            ],
+            "name": "Commodore 64"
+          }
+        ]
+      },
+      "size": 254947,
+      "url": "https://github.com/julenvitoria/c64-retro-go-sd/releases/tag/v0.1.7",
+      "version": "v0.1.7"
+    }
+  },
   "julenvitoria/cannonball-retro-go-sd": {
     "pre": null,
     "release": {
