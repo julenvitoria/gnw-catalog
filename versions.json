@@ -130,9 +130,11 @@
   "_installer": [
     "alfchk/vb-retro-go-sd",
     "julenvitoria/ESPectrum-retro-go-sd",
+    "julenvitoria/c64-retro-go-sd",
     "julenvitoria/filemanager-retro-go-sd",
     "julenvitoria/megacd-retro-go-sd",
     "julenvitoria/tic80-retro-go-sd",
+    "landsat77/music-player-gnw",
     "sylverb/LCD-Game-Emulator-retro-go-sd",
     "sylverb/PokeMini-retro-go-sd",
     "sylverb/SMSPlusGX-retro-go-sd",
@@ -898,21 +900,14 @@
     }
   },
   "sylverb/game-and-watch-retro-go-sd": {
-    "pre": {
-      "date": "2026-11-24",
-      "download": "https://github.com/sylverb/game-and-watch-retro-go-sd/releases/download/v2.0.0-rc2/retro-go_update.bin",
-      "file": "retro-go_update.bin",
-      "size": 6096900,
-      "url": "https://github.com/sylverb/game-and-watch-retro-go-sd/releases/tag/v2.0.0-rc2",
-      "version": "v2.0.0-rc2"
-    },
+    "pre": null,
     "release": {
-      "date": "2026-07-29",
-      "download": "https://github.com/sylverb/game-and-watch-retro-go-sd/releases/download/v1.4.1/retro-go_update.bin",
+      "date": "2026-12-24",
+      "download": "https://github.com/sylverb/game-and-watch-retro-go-sd/releases/download/v2.0.0/retro-go_update.bin",
       "file": "retro-go_update.bin",
-      "size": 6690820,
-      "url": "https://github.com/sylverb/game-and-watch-retro-go-sd/releases/tag/v1.4.1",
-      "version": "v1.4.1"
+      "size": 5615620,
+      "url": "https://github.com/sylverb/game-and-watch-retro-go-sd/releases/tag/v2.0.0",
+      "version": "v2.0.0"
     }
   },
   "sylverb/gba-retro-go-sd": {
