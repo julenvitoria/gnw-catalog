@@ -267,8 +267,8 @@
   "julenvitoria/DosAT-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-23",
-      "download": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/download/v0.3.9/dosat-sd.zip",
+      "date": "2026-12-24",
+      "download": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/download/v0.3.10/dosat-sd.zip",
       "file": "dosat-sd.zip",
       "info": {
         "abi": 2,
@@ -284,9 +284,9 @@
           }
         ]
       },
-      "size": 138393,
-      "url": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/tag/v0.3.9",
-      "version": "v0.3.9"
+      "size": 138581,
+      "url": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/tag/v0.3.10",
+      "version": "v0.3.10"
     }
   },
   "julenvitoria/DosXT-retro-go-sd": {
@@ -318,9 +318,9 @@
   "julenvitoria/ESPectrum-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-14",
-      "download": "https://github.com/julenvitoria/ESPectrum-retro-go-sd/releases/download/v0.2.1/espectrum-v0.2.1.zip",
-      "file": "espectrum-v0.2.1.zip",
+      "date": "2026-12-24",
+      "download": "https://github.com/julenvitoria/ESPectrum-retro-go-sd/releases/download/v0.3.0/espectrum-v0.3.0.zip",
+      "file": "espectrum-v0.3.0.zip",
       "info": {
         "abi": 2,
         "core": "ESPectrum",
@@ -341,9 +341,9 @@
           }
         ]
       },
-      "size": 233254,
-      "url": "https://github.com/julenvitoria/ESPectrum-retro-go-sd/releases/tag/v0.2.1",
-      "version": "v0.2.1"
+      "size": 233748,
+      "url": "https://github.com/julenvitoria/ESPectrum-retro-go-sd/releases/tag/v0.3.0",
+      "version": "v0.3.0"
     }
   },
   "julenvitoria/c64-retro-go-sd": {
