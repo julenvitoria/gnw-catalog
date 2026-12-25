@@ -64,10 +64,11 @@
     }
   },
   "Macs75/pico8_gnw_distro": {
-    "pre": {
-      "date": "2026-10-01",
-      "download": "https://github.com/Macs75/pico8_gnw_distro/releases/download/v.2.0.1/pico8_cores-2026-10.01.zip",
-      "file": "pico8_cores-2026-10.01.zip",
+    "pre": null,
+    "release": {
+      "date": "2026-12-25",
+      "download": "https://github.com/Macs75/pico8_gnw_distro/releases/download/v.2.1.0/pico8_cores-2026-12-25.zip",
+      "file": "pico8_cores-2026-12-25.zip",
       "info": {
         "abi": 2,
         "core": "PICO-8",
@@ -83,20 +84,9 @@
           }
         ]
       },
-      "size": 206399,
-      "url": "https://github.com/Macs75/pico8_gnw_distro/releases/tag/v.2.0.1",
-      "version": "v.2.0.1"
-    },
-    "release": {
-      "date": "2026-06-07",
-      "download": "https://github.com/Macs75/pico8_gnw_distro/releases/download/v.0.1.6/pico8_cores-2026-06-07.zip",
-      "file": "pico8_cores-2026-06-07.zip",
-      "info": {
-        "header": 1
-      },
-      "size": 193917,
-      "url": "https://github.com/Macs75/pico8_gnw_distro/releases/tag/v.0.1.6",
-      "version": "v.0.1.6"
+      "size": 207266,
+      "url": "https://github.com/Macs75/pico8_gnw_distro/releases/tag/v.2.1.0",
+      "version": "v.2.1.0"
     }
   },
   "Macs75/snes-retro-go-sd": {
@@ -481,8 +471,8 @@
   "julenvitoria/tic80-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-19",
-      "download": "https://github.com/julenvitoria/tic80-retro-go-sd/releases/download/v0.2.1/tic80.bin",
+      "date": "2026-12-25",
+      "download": "https://github.com/julenvitoria/tic80-retro-go-sd/releases/download/v0.2.2/tic80.bin",
       "file": "tic80.bin",
       "info": {
         "abi": 2,
@@ -498,9 +488,9 @@
           }
         ]
       },
-      "size": 214854,
-      "url": "https://github.com/julenvitoria/tic80-retro-go-sd/releases/tag/v0.2.1",
-      "version": "v0.2.1"
+      "size": 214950,
+      "url": "https://github.com/julenvitoria/tic80-retro-go-sd/releases/tag/v0.2.2",
+      "version": "v0.2.2"
     }
   },
   "landsat77/another-world-gnw": {
