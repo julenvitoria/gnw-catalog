@@ -985,6 +985,18 @@
         "en": "Beetle VB (Mednafen) with a V810 recompiler: the 26 games tested run at full speed. Games as .vb in /roms/vb/, no BIOS needed. The left eye in red, scaled to 320 pixels wide; saves in /data/vb/ and Retro-Go states. The right D-pad is not mapped yet.",
         "es": "Beetle VB (Mednafen) con un recompilador de V810: los 26 juegos probados van a velocidad completa. Juegos en .vb en /roms/vb/, sin BIOS. El ojo izquierdo en rojo, escalado a 320 píxeles de ancho; partidas guardadas en /data/vb/ y estados de Retro-Go. La cruceta derecha aún no está asignada."
       }
+    },
+    {
+      "repo": "alfchk/playdia-retro-go-sd",
+      "name": "Playdia",
+      "kind": "core",
+      "system": "Bandai Playdia",
+      "asset": "playdia.bin",
+      "data": "own",
+      "desc": {
+        "en": "Bandai Playdia, the full-motion video console, based on PlaydiaEmu. Early: two games checked on a PC and in a Game & Watch emulator, not on a real console yet. Games as .chd, or .cue/.bin in a folder each, in /roms/playdia/, no BIOS needed; save states.",
+        "es": "Bandai Playdia, la consola de juegos en vídeo, a partir de PlaydiaEmu. En sus inicios: dos juegos comprobados en PC y en un emulador de Game & Watch, aún no en una consola real. Juegos en .chd, o en .cue/.bin con una carpeta cada uno, en /roms/playdia/, sin BIOS; partidas guardadas."
+      }
     }
   ]
 }
