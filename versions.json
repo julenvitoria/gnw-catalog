@@ -446,8 +446,8 @@
   "julenvitoria/megacd-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-25",
-      "download": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/download/v0.3.9/megacd.bin",
+      "date": "2026-12-26",
+      "download": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/download/v0.3.10/megacd.bin",
       "file": "megacd.bin",
       "info": {
         "abi": 2,
@@ -455,6 +455,7 @@
         "header": 3,
         "systems": [
           {
+            "cdrom": true,
             "dir": "megacd",
             "ext": [
               "cue",
@@ -465,9 +466,9 @@
           }
         ]
       },
-      "size": 741960,
-      "url": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/tag/v0.3.9",
-      "version": "v0.3.9"
+      "size": 742788,
+      "url": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/tag/v0.3.10",
+      "version": "v0.3.10"
     }
   },
   "julenvitoria/scummvm-retro-go-sd": {
