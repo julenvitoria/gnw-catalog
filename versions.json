@@ -286,8 +286,8 @@
   "julenvitoria/DosAT-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-24",
-      "download": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/download/v0.3.10/dosat-sd.zip",
+      "date": "2026-12-26",
+      "download": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/download/v0.4.0/dosat-sd.zip",
       "file": "dosat-sd.zip",
       "info": {
         "abi": 2,
@@ -303,9 +303,9 @@
           }
         ]
       },
-      "size": 138581,
-      "url": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/tag/v0.3.10",
-      "version": "v0.3.10"
+      "size": 160880,
+      "url": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/tag/v0.4.0",
+      "version": "v0.4.0"
     }
   },
   "julenvitoria/DosXT-retro-go-sd": {
@@ -368,8 +368,8 @@
   "julenvitoria/c64-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-23",
-      "download": "https://github.com/julenvitoria/c64-retro-go-sd/releases/download/v0.1.7/c64.bin",
+      "date": "2026-12-26",
+      "download": "https://github.com/julenvitoria/c64-retro-go-sd/releases/download/v0.1.8/c64.bin",
       "file": "c64.bin",
       "info": {
         "abi": 2,
@@ -391,9 +391,9 @@
           }
         ]
       },
-      "size": 254947,
-      "url": "https://github.com/julenvitoria/c64-retro-go-sd/releases/tag/v0.1.7",
-      "version": "v0.1.7"
+      "size": 257771,
+      "url": "https://github.com/julenvitoria/c64-retro-go-sd/releases/tag/v0.1.8",
+      "version": "v0.1.8"
     }
   },
   "julenvitoria/cannonball-retro-go-sd": {
@@ -421,8 +421,8 @@
   "julenvitoria/gmrunner-retro-go-sd": {
     "pre": null,
     "release": {
-      "date": "2026-12-25",
-      "download": "https://github.com/julenvitoria/gmrunner-retro-go-sd/releases/download/v0.4.39/gmr.bin",
+      "date": "2026-12-26",
+      "download": "https://github.com/julenvitoria/gmrunner-retro-go-sd/releases/download/v0.4.40/gmr.bin",
       "file": "gmr.bin",
       "info": {
         "abi": 2,
@@ -438,9 +438,9 @@
           }
         ]
       },
-      "size": 244858,
-      "url": "https://github.com/julenvitoria/gmrunner-retro-go-sd/releases/tag/v0.4.39",
-      "version": "v0.4.39"
+      "size": 244970,
+      "url": "https://github.com/julenvitoria/gmrunner-retro-go-sd/releases/tag/v0.4.40",
+      "version": "v0.4.40"
     }
   },
   "julenvitoria/megacd-retro-go-sd": {
