@@ -422,7 +422,7 @@
     "pre": null,
     "release": {
       "date": "2026-12-26",
-      "download": "https://github.com/julenvitoria/gmrunner-retro-go-sd/releases/download/v0.4.40/gmr.bin",
+      "download": "https://github.com/julenvitoria/gmrunner-retro-go-sd/releases/download/v0.4.41/gmr.bin",
       "file": "gmr.bin",
       "info": {
         "abi": 2,
@@ -438,9 +438,9 @@
           }
         ]
       },
-      "size": 244970,
-      "url": "https://github.com/julenvitoria/gmrunner-retro-go-sd/releases/tag/v0.4.40",
-      "version": "v0.4.40"
+      "size": 247362,
+      "url": "https://github.com/julenvitoria/gmrunner-retro-go-sd/releases/tag/v0.4.41",
+      "version": "v0.4.41"
     }
   },
   "julenvitoria/megacd-retro-go-sd": {
