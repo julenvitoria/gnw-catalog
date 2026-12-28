@@ -882,11 +882,20 @@
           "bios_CD_U.bin",
           "bios_CD_E.bin",
           "bios_CD_J.bin"
-        ]
+        ],
+        "about": {
+          "bios_CD_U.bin": {"what": {"en": "US BIOS", "es": "BIOS de EE. UU."}, "size": 131072, "when": {"en": "for US discs", "es": "para discos de EE. UU."}},
+          "bios_CD_E.bin": {"what": {"en": "European BIOS", "es": "BIOS europea"}, "size": 131072, "when": {"en": "for European discs", "es": "para discos europeos"}},
+          "bios_CD_J.bin": {"what": {"en": "Japanese BIOS", "es": "BIOS japonesa"}, "size": 131072, "when": {"en": "for Japanese discs", "es": "para discos japoneses"}}
+        }
       },
       "desc": {
-        "en": "Work in progress, but it plays: Sonic CD, Final Fight CD, Silpheed, SoulStar… at full speed. Games as .cue/.bin, .iso or small-block .chd in /roms/megacd/; saves, RAM cartridge and multi-disc games. Needs one Mega-CD BIOS (the disc's region, or another).",
-        "es": "En desarrollo, pero ya juega: Sonic CD, Final Fight CD, Silpheed, SoulStar… a velocidad completa. Juegos en .cue/.bin, .iso o .chd de bloques pequeños en /roms/megacd/; partidas guardadas, cartucho de RAM y juegos de varios discos. Necesita una BIOS de Mega-CD (la de la región del disco, u otra)."
+        "en": "Work in progress, but it plays: Sonic CD, Final Fight CD, Silpheed, SoulStar… at full speed. Games as .cue/.bin, .iso or small-block .chd in /roms/megacd/; saves, RAM cartridge and multi-disc games. Needs the BIOS of each disc's region: the extractor page checks yours and names them.",
+        "es": "En desarrollo, pero ya juega: Sonic CD, Final Fight CD, Silpheed, SoulStar… a velocidad completa. Juegos en .cue/.bin, .iso o .chd de bloques pequeños en /roms/megacd/; partidas guardadas, cartucho de RAM y juegos de varios discos. Necesita la BIOS de la región de cada disco: la página del extractor comprueba las tuyas y les pone su nombre."
+      },
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
