@@ -968,9 +968,13 @@
       "system": "OpenBOR",
       "asset": "openbor-sd.zip",
       "data": "free",
+      "extra": {
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
+      },
       "desc": {
-        "en": "Experimental. The engine of Beats of Rage and the 2D beat 'em ups made with it: 31 games tried on the console. Each .pak is prepared on a Linux PC with the tools of the release and goes in /roms/openbor/; games in 8-bit colour at 320×240, saves of the game's own and RETRO-GO's slots. High-resolution or 32-bit colour games do not fit.",
-        "es": "Experimental. El motor de Beats of Rage y de los juegos de lucha callejera en 2D hechos con él: 31 juegos probados en la consola. Cada .pak se prepara en un PC con Linux con las herramientas de la release y va en /roms/openbor/; juegos de 320×240 en color de 8 bits, partidas del propio juego y ranuras de RETRO-GO. Los de alta resolución o color de 32 bits no caben."
+        "en": "Experimental. The engine of Beats of Rage and the 2D beat 'em ups made with it: 31 games tried on the console. The extractor page prepares each .pak in your browser, or prepare.py on a Linux PC with the tools of the release; it goes in /roms/openbor/; games in 8-bit colour at 320×240, saves of the game's own and RETRO-GO's slots. High-resolution or 32-bit colour games do not fit.",
+        "es": "Experimental. El motor de Beats of Rage y de los juegos de lucha callejera en 2D hechos con él: 31 juegos probados en la consola. La página del extractor prepara cada .pak en tu navegador, o prepare.py en un PC con Linux con las herramientas de la release; va en /roms/openbor/; juegos de 320×240 en color de 8 bits, partidas del propio juego y ranuras de RETRO-GO. Los de alta resolución o color de 32 bits no caben."
       }
     },
     {
