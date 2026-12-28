@@ -471,6 +471,31 @@
       "version": "v0.3.11"
     }
   },
+  "julenvitoria/openbor-retro-go-sd": {
+    "pre": {
+      "date": "2026-12-28",
+      "download": "https://github.com/julenvitoria/openbor-retro-go-sd/releases/download/v0.1.11/openbor-sd.zip",
+      "file": "openbor-sd.zip",
+      "info": {
+        "abi": 2,
+        "core": "OpenBOR",
+        "header": 3,
+        "systems": [
+          {
+            "dir": "openbor",
+            "ext": [
+              "pak"
+            ],
+            "name": "OpenBOR"
+          }
+        ]
+      },
+      "size": 236131,
+      "url": "https://github.com/julenvitoria/openbor-retro-go-sd/releases/tag/v0.1.11",
+      "version": "v0.1.11"
+    },
+    "release": null
+  },
   "julenvitoria/scummvm-retro-go-sd": {
     "pre": null,
     "release": {
