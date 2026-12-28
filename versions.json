@@ -474,7 +474,7 @@
   "julenvitoria/openbor-retro-go-sd": {
     "pre": {
       "date": "2026-12-28",
-      "download": "https://github.com/julenvitoria/openbor-retro-go-sd/releases/download/v0.1.11/openbor-sd.zip",
+      "download": "https://github.com/julenvitoria/openbor-retro-go-sd/releases/download/v0.1.12/openbor-sd.zip",
       "file": "openbor-sd.zip",
       "info": {
         "abi": 2,
@@ -490,9 +490,9 @@
           }
         ]
       },
-      "size": 236131,
-      "url": "https://github.com/julenvitoria/openbor-retro-go-sd/releases/tag/v0.1.11",
-      "version": "v0.1.11"
+      "size": 236420,
+      "url": "https://github.com/julenvitoria/openbor-retro-go-sd/releases/tag/v0.1.12",
+      "version": "v0.1.12"
     },
     "release": null
   },
