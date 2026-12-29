@@ -14,7 +14,7 @@
       "name": "DosAT",
       "kind": "core",
       "system": "MS-DOS (386, VGA)",
-      "asset": "dosat.bin",
+      "asset": "dosat-sd.zip",
       "desc": {
         "en": "MS-DOS PC emulator: 386, VGA, Sound Blaster and AdLib, with save states.",
         "es": "Emulador de PC con MS-DOS: 386, VGA, Sound Blaster y AdLib, con partidas guardadas."
