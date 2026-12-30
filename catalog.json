@@ -20,8 +20,8 @@
         "es": "Emulador de PC con MS-DOS: 386, VGA, Sound Blaster y AdLib, con partidas guardadas."
       },
       "extra": {
-        "url": "https://julenvitoria.github.io/dos-gnw-imager/",
-        "label": "imager"
+        "url": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
+        "label": "extractor"
       }
     },
     {
@@ -83,8 +83,8 @@
       "system": "Web",
       "web": "https://julenvitoria.github.io/dos-gnw-imager/",
       "desc": {
-        "en": "Makes the disk images and .cfg files for DosAT and DosXT, in your browser, and gets the files back out of a disk image. For DosAT it also installs games from CD (.iso or .cue/.bin) with their own installer.",
-        "es": "Crea las imágenes de disco y los .cfg de DosAT y DosXT, en tu navegador, y saca los archivos de una imagen de disco. Para DosAT también instala juegos desde CD (.iso o .cue/.bin) con su propio instalador."
+        "en": "Makes the disk images and .cfg files for DosXT, in your browser, turns a folder into a disk image and back, and installs DOS games from CD (.iso or .cue/.bin) with their own installer.",
+        "es": "Crea las imágenes de disco y los .cfg de DosXT, en tu navegador, convierte una carpeta en imagen de disco y al revés, e instala juegos de DOS desde CD (.iso o .cue/.bin) con su propio instalador."
       }
     },
     {
@@ -819,8 +819,8 @@
       "system": "Web",
       "web": "https://julenvitoria.github.io/game-prep-retro-go-sd/",
       "desc": {
-        "en": "Makes the data files that ports need from your own game files, in your browser: Super Mario World, Zelda 3, Doom, Neo Geo, Another World, Tomb Raider, Wolfenstein 3D, VVVVVV, Tyrian, Prince of Persia, Flashback, Jazz Jackrabbit and EarthBound.",
-        "es": "Crea los archivos de datos que necesitan los ports a partir de tus propios archivos del juego, en tu navegador: Super Mario World, Zelda 3, Doom, Neo Geo, Another World, Tomb Raider, Wolfenstein 3D, VVVVVV, Tyrian, Prince of Persia, Flashback, Jazz Jackrabbit y EarthBound."
+        "en": "Makes the data files that ports need from your own game files, in your browser: Super Mario World, Zelda 3, Doom, Neo Geo, Another World, Tomb Raider, Wolfenstein 3D, VVVVVV, Tyrian, Prince of Persia, Flashback, Jazz Jackrabbit and EarthBound. It also prepares MS-DOS games for DosAT.",
+        "es": "Crea los archivos de datos que necesitan los ports a partir de tus propios archivos del juego, en tu navegador: Super Mario World, Zelda 3, Doom, Neo Geo, Another World, Tomb Raider, Wolfenstein 3D, VVVVVV, Tyrian, Prince of Persia, Flashback, Jazz Jackrabbit y EarthBound. También prepara juegos de MS-DOS para DosAT."
       }
     },
     {
