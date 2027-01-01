@@ -172,6 +172,32 @@
       "version": "v1.1.0"
     }
   },
+  "alfchk/Gamecom-retro-go-sd": {
+    "pre": null,
+    "release": {
+      "date": "2026-12-19",
+      "download": "https://github.com/alfchk/Gamecom-retro-go-sd/releases/download/v0.4.4/gamecom.bin",
+      "file": "gamecom.bin",
+      "info": {
+        "abi": 2,
+        "core": "game.com",
+        "header": 3,
+        "systems": [
+          {
+            "dir": "gamecom",
+            "ext": [
+              "tgc",
+              "bin"
+            ],
+            "name": "Tiger game.com"
+          }
+        ]
+      },
+      "size": 81332,
+      "url": "https://github.com/alfchk/Gamecom-retro-go-sd/releases/tag/v0.4.4",
+      "version": "v0.4.4"
+    }
+  },
   "alfchk/Laserdisc-retro-go-sd": {
     "pre": null,
     "release": {
@@ -447,7 +473,7 @@
     "pre": null,
     "release": {
       "date": "2027-01-01",
-      "download": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/download/v0.3.13/megacd.bin",
+      "download": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/download/v0.3.14/megacd.bin",
       "file": "megacd.bin",
       "info": {
         "abi": 2,
@@ -466,9 +492,9 @@
           }
         ]
       },
-      "size": 759808,
-      "url": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/tag/v0.3.13",
-      "version": "v0.3.13"
+      "size": 762680,
+      "url": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/tag/v0.3.14",
+      "version": "v0.3.14"
     }
   },
   "julenvitoria/openbor-retro-go-sd": {
