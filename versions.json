@@ -313,7 +313,7 @@
     "pre": null,
     "release": {
       "date": "2027-01-01",
-      "download": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/download/v0.8.0/dosat-sd.zip",
+      "download": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/download/v0.8.1/dosat-sd.zip",
       "file": "dosat-sd.zip",
       "info": {
         "abi": 2,
@@ -329,9 +329,9 @@
           }
         ]
       },
-      "size": 184218,
-      "url": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/tag/v0.8.0",
-      "version": "v0.8.0"
+      "size": 184744,
+      "url": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/tag/v0.8.1",
+      "version": "v0.8.1"
     }
   },
   "julenvitoria/DosXT-retro-go-sd": {
