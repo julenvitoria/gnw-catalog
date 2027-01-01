@@ -355,6 +355,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2027-01-01T23:25:17Z",
       "size": 184744,
       "url": "https://github.com/julenvitoria/DosAT-retro-go-sd/releases/tag/v0.8.1",
       "version": "v0.8.1"
