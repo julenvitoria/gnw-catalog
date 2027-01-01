@@ -1022,6 +1022,24 @@
         "en": "Bandai Playdia, the full-motion video console, based on PlaydiaEmu. Early: two games checked on a PC and in a Game & Watch emulator, not on a real console yet. Games as .chd, or .cue/.bin in a folder each, in /roms/playdia/, no BIOS needed; save states.",
         "es": "Bandai Playdia, la consola de juegos en vídeo, a partir de PlaydiaEmu. En sus inicios: dos juegos comprobados en PC y en un emulador de Game & Watch, aún no en una consola real. Juegos en .chd, o en .cue/.bin con una carpeta cada uno, en /roms/playdia/, sin BIOS; partidas guardadas."
       }
+    },
+    {
+      "repo": "alfchk/Gamecom-retro-go-sd",
+      "name": "Game.com",
+      "kind": "core",
+      "system": "Tiger Game.com",
+      "asset": "gamecom.bin",
+      "bios": {
+        "dir": "gamecom",
+        "files": [
+          "internal.bin",
+          "external.bin"
+        ]
+      },
+      "desc": {
+        "en": "Tiger Game.com, the 1997 handheld with a touch screen, based on nugget-tgc. Early: games start and play at full speed, and some screens are slow on the real console too. Games as .tgc or .bin in /roms/gamecom/. TIME turns the stylus on and off; save states.",
+        "es": "Tiger Game.com, la portátil de 1997 con pantalla táctil, a partir de nugget-tgc. En sus inicios: los juegos arrancan y van a velocidad completa, y algunas pantallas también son lentas en la consola real. Juegos en .tgc o .bin en /roms/gamecom/. TIME activa y desactiva el lápiz; partidas guardadas."
+      }
     }
   ]
 }
