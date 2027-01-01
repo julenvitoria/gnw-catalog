@@ -56,4 +56,12 @@ export default {
   bios_inc: "BIOS в комплекте",
   officials: "Официальные",
   extractor: "Создать данные",
+  news: "Новинки",
+  news_hint: "Сортировать по дате последней версии",
+  notes: "Что изменилось",
+  notes_older: "Предыдущие версии на GitHub",
+  notes_loading: "Загрузка описания…",
+  notes_error: "Не удалось загрузить описание версии. Его можно прочитать на GitHub.",
+  notes_cut: "Продолжение описания — на GitHub.",
+  close: "Закрыть",
 };

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Write versions.json: the latest releases of every repo in catalog.json.
+"""Write versions.json and notes.json: the latest releases of every repo in
+catalog.json, and what their authors say of them.
 
 For each repo -- every item, the firmware, and the "upstream" of every fork --
 it records two things:
@@ -8,7 +9,7 @@ it records two things:
   pre      the newest pre-release, only when it is newer than that release
            (a core whose next version needs the firmware's RC, the RC itself)
 
-each with its version, date, page and the file to offer for download: the
+each with its version, date and time, page and the file to offer for download: the
 item's "asset" glob if it has one, else the first .zip, else the first .bin,
 never a file with "debug" in its name. Items with "web" (a page, not a
 download) are skipped.
@@ -17,6 +18,12 @@ For a core it also downloads that file once per version and reads the header
 the firmware itself reads (gnw_core_meta_t, see read_core()): the launcher tabs
 the core adds, their /roms/ folder and extensions, and the header version,
 which says which firmware it is for (3 = v2.0.0-rc1 and later, older = 1.x).
+
+notes.json holds the notes of the newest of the two, for the projects on the
+page, just as their author wrote them: text by others, which js/notes.js turns
+into a few plain elements. It is a file of its own so that the page only
+downloads it when somebody opens some notes; "notes": true in versions.json
+says that there are any.
 
 Runs in .github/workflows/versions.yml with GITHUB_TOKEN; locally it works
 too (set GH_TOKEN for more than 60 requests an hour). A repo that cannot be
@@ -64,11 +71,26 @@ def pick_asset(assets, pattern):
     return assets[0] if assets else None
 
 
+NOTES_MAX = 20000                                    # characters kept of each
+
+
+def notes_of(rel):
+    """What the author wrote about a release, or None when there is nothing."""
+    body = (rel.get("body") or "").replace("\r\n", "\n").replace("\0", "").strip()
+    if not body:
+        return None
+    notes = {"version": rel["tag_name"], "body": body[:NOTES_MAX]}
+    if len(body) > NOTES_MAX:
+        notes["cut"] = True
+    return notes
+
+
 def describe(rel, pattern):
     a = pick_asset(rel.get("assets", []), pattern)
     return {
         "version": rel["tag_name"],
         "date": (rel.get("published_at") or "")[:10],
+        "published": rel.get("published_at"),
         "url": rel["html_url"],
         "file": a["name"] if a else None,
         "download": a["browser_download_url"] if a else None,
@@ -176,8 +198,26 @@ def releases(repo, pattern):
     pre = next((r for r in rels if r.get("prerelease")), None)
     if pre and full and (pre.get("published_at") or "") <= (full.get("published_at") or ""):
         pre = None                       # an older pre-release is history, not an option
-    return {"release": describe(full, pattern) if full else None,
-            "pre": describe(pre, pattern) if pre else None}
+    entry = {"release": describe(full, pattern) if full else None,
+             "pre": describe(pre, pattern) if pre else None}
+    notes = notes_of(pre or full) if pre or full else None
+    if notes:
+        entry["pre" if pre else "release"]["notes"] = True
+    return entry, notes
+
+
+def load(path):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return {}
+
+
+def save(path, data):
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False, indent=2, sort_keys=True)
+        fh.write("\n")
 
 
 def main():
@@ -197,20 +237,23 @@ def main():
             wanted.setdefault(it["upstream"], it.get("asset"))
 
     path = os.path.join(ROOT, "versions.json")
-    try:
-        with open(path, encoding="utf-8") as fh:
-            previous = json.load(fh)
-    except (OSError, ValueError):
-        previous = {}
+    previous = load(path)
+    notes_path = os.path.join(ROOT, "notes.json")
+    previous_notes = load(notes_path)
+    shown = {it["repo"] for it in cat["items"]}      # the originals of the forks have no notes here
 
-    out = {}
+    out, notes = {}, {}
     for repo, pattern in wanted.items():
         try:
-            out[repo] = releases(repo, pattern)
+            out[repo], text = releases(repo, pattern)
         except (urllib.error.URLError, OSError) as e:
             out[repo] = previous.get(repo)
+            if repo in previous_notes:
+                notes[repo] = previous_notes[repo]
             print(f"{repo}: {e} (kept the previous entry)", file=sys.stderr)
             continue
+        if text and repo in shown:
+            notes[repo] = text
         if repo in cores:
             add_core_info(out[repo], previous.get(repo))
         r, p = out[repo]["release"], out[repo]["pre"]
@@ -223,9 +266,8 @@ def main():
         out["_installer"] = previous.get("_installer", [])
         print(f"installer list: {e} (kept the previous one)", file=sys.stderr)
 
-    with open(path, "w", encoding="utf-8") as fh:
-        json.dump(out, fh, ensure_ascii=False, indent=2, sort_keys=True)
-        fh.write("\n")
+    save(path, out)
+    save(notes_path, notes)
 
 
 if __name__ == "__main__":

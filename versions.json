@@ -5,6 +5,8 @@
       "date": "2026-10-29",
       "download": "https://github.com/BrianPugh/retro-go-sd-earthbound/releases/download/v0.1.4/EarthBound-v0.1.4.zip",
       "file": "EarthBound-v0.1.4.zip",
+      "notes": true,
+      "published": "2026-10-29T00:32:37Z",
       "size": 252895,
       "url": "https://github.com/BrianPugh/retro-go-sd-earthbound/releases/tag/v0.1.4",
       "version": "v0.1.4"
@@ -31,6 +33,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-07T10:06:22Z",
       "size": 226640,
       "url": "https://github.com/Macs75/gba-retro-go-sd/releases/tag/v0.1.1",
       "version": "v0.1.1"
@@ -58,6 +62,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-05T17:56:44Z",
       "size": 149219,
       "url": "https://github.com/Macs75/gngeo-retro-go-sd/releases/tag/v0.0.8",
       "version": "v0.0.8"
@@ -84,6 +90,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-25T15:41:57Z",
       "size": 207266,
       "url": "https://github.com/Macs75/pico8_gnw_distro/releases/tag/v.2.1.0",
       "version": "v.2.1.0"
@@ -112,6 +120,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-10-23T18:01:08Z",
       "size": 369303,
       "url": "https://github.com/Macs75/snes-retro-go-sd/releases/tag/v0.0.9",
       "version": "v0.0.9"
@@ -167,6 +177,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-13T22:14:16Z",
       "size": 129776,
       "url": "https://github.com/alfchk/Actionmax-retro-go-sd/releases/tag/v1.1.0",
       "version": "v1.1.0"
@@ -193,6 +205,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-19T18:57:13Z",
       "size": 81332,
       "url": "https://github.com/alfchk/Gamecom-retro-go-sd/releases/tag/v0.4.4",
       "version": "v0.4.4"
@@ -218,6 +232,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-13T22:26:58Z",
       "size": 271452,
       "url": "https://github.com/alfchk/Laserdisc-retro-go-sd/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -245,6 +261,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-25T20:30:37Z",
       "size": 88304,
       "url": "https://github.com/alfchk/playdia-retro-go-sd/releases/tag/v0.1.3",
       "version": "v0.1.3"
@@ -271,6 +289,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-19T19:08:08Z",
       "size": 87590,
       "url": "https://github.com/alfchk/vb-retro-go-sd/releases/tag/v1.0.1",
       "version": "v1.0.1"
@@ -282,6 +302,8 @@
       "date": "2026-12-07",
       "download": "https://github.com/dadagm/GameWatchEbook/releases/download/v1.0.0/EbookReader.bin",
       "file": "EbookReader.bin",
+      "notes": true,
+      "published": "2026-12-07T15:24:14Z",
       "size": 273731,
       "url": "https://github.com/dadagm/GameWatchEbook/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -293,6 +315,8 @@
       "date": "2026-12-06",
       "download": "https://github.com/dadagm/GameWatchMusicPlayer/releases/download/v1.0.4/MusicPlayer.bin",
       "file": "MusicPlayer.bin",
+      "notes": true,
+      "published": "2026-12-06T10:26:07Z",
       "size": 332347,
       "url": "https://github.com/dadagm/GameWatchMusicPlayer/releases/tag/v1.0.4",
       "version": "v1.0.4"
@@ -304,6 +328,8 @@
       "date": "2026-12-05",
       "download": "https://github.com/dadagm/GameWatchVideoPlayer/releases/download/v1.0.2/VideoPlayer.bin",
       "file": "VideoPlayer.bin",
+      "notes": true,
+      "published": "2026-12-05T15:56:09Z",
       "size": 143632,
       "url": "https://github.com/dadagm/GameWatchVideoPlayer/releases/tag/v1.0.2",
       "version": "v1.0.2"
@@ -355,6 +381,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-08T14:21:19Z",
       "size": 188308,
       "url": "https://github.com/julenvitoria/DosXT-retro-go-sd/releases/tag/v1.0.3",
       "version": "v1.0.3"
@@ -386,6 +414,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-24T14:06:06Z",
       "size": 233748,
       "url": "https://github.com/julenvitoria/ESPectrum-retro-go-sd/releases/tag/v0.3.0",
       "version": "v0.3.0"
@@ -417,6 +447,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-26T12:56:02Z",
       "size": 257771,
       "url": "https://github.com/julenvitoria/c64-retro-go-sd/releases/tag/v0.1.8",
       "version": "v0.1.8"
@@ -428,6 +460,8 @@
       "date": "2026-11-29",
       "download": "https://github.com/julenvitoria/cannonball-retro-go-sd/releases/download/v1.1.0/Cannonball.bin",
       "file": "Cannonball.bin",
+      "notes": true,
+      "published": "2026-11-29T22:02:36Z",
       "size": 141416,
       "url": "https://github.com/julenvitoria/cannonball-retro-go-sd/releases/tag/v1.1.0",
       "version": "v1.1.0"
@@ -439,6 +473,8 @@
       "date": "2026-12-23",
       "download": "https://github.com/julenvitoria/filemanager-retro-go-sd/releases/download/v1.3.0/FileManager.bin",
       "file": "FileManager.bin",
+      "notes": true,
+      "published": "2026-12-23T19:56:19Z",
       "size": 125224,
       "url": "https://github.com/julenvitoria/filemanager-retro-go-sd/releases/tag/v1.3.0",
       "version": "v1.3.0"
@@ -464,6 +500,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-29T15:58:48Z",
       "size": 255410,
       "url": "https://github.com/julenvitoria/gmrunner-retro-go-sd/releases/tag/v0.4.43",
       "version": "v0.4.43"
@@ -492,6 +530,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2027-01-01T22:39:18Z",
       "size": 762680,
       "url": "https://github.com/julenvitoria/megacd-retro-go-sd/releases/tag/v0.3.14",
       "version": "v0.3.14"
@@ -516,6 +556,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-28T23:49:22Z",
       "size": 236420,
       "url": "https://github.com/julenvitoria/openbor-retro-go-sd/releases/tag/v0.1.12",
       "version": "v0.1.12"
@@ -542,6 +584,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-25T01:19:52Z",
       "size": 20262991,
       "url": "https://github.com/julenvitoria/scummvm-retro-go-sd/releases/tag/v1.0.6",
       "version": "v1.0.6"
@@ -567,6 +611,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-25T15:52:37Z",
       "size": 214950,
       "url": "https://github.com/julenvitoria/tic80-retro-go-sd/releases/tag/v0.2.2",
       "version": "v0.2.2"
@@ -578,6 +624,8 @@
       "date": "2026-10-19",
       "download": "https://github.com/landsat77/another-world-gnw/releases/download/v1.1.1/AnotherWorld-v1.1.1.zip",
       "file": "AnotherWorld-v1.1.1.zip",
+      "notes": true,
+      "published": "2026-10-19T08:44:56Z",
       "size": 29331,
       "url": "https://github.com/landsat77/another-world-gnw/releases/tag/v1.1.1",
       "version": "v1.1.1"
@@ -589,6 +637,8 @@
       "date": "2026-10-25",
       "download": "https://github.com/landsat77/crs68k-gnw/releases/download/v1.1.0/ChoRenSha-v1.1.0.zip",
       "file": "ChoRenSha-v1.1.0.zip",
+      "notes": true,
+      "published": "2026-10-25T08:09:14Z",
       "size": 8265056,
       "url": "https://github.com/landsat77/crs68k-gnw/releases/tag/v1.1.0",
       "version": "v1.1.0"
@@ -600,6 +650,8 @@
       "date": "2026-10-19",
       "download": "https://github.com/landsat77/flashback-gnw/releases/download/v1.0.2/Flashback-v1.0.2.zip",
       "file": "Flashback-v1.0.2.zip",
+      "notes": true,
+      "published": "2026-10-19T08:47:51Z",
       "size": 1241360,
       "url": "https://github.com/landsat77/flashback-gnw/releases/tag/v1.0.2",
       "version": "v1.0.2"
@@ -611,6 +663,8 @@
       "date": "2026-10-26",
       "download": "https://github.com/landsat77/heart-of-darkness-gnw/releases/download/v1.0.1/HeartOfDarkness-v1.0.1.zip",
       "file": "HeartOfDarkness-v1.0.1.zip",
+      "notes": true,
+      "published": "2026-10-26T07:28:02Z",
       "size": 140010,
       "url": "https://github.com/landsat77/heart-of-darkness-gnw/releases/tag/v1.0.1",
       "version": "v1.0.1"
@@ -622,6 +676,8 @@
       "date": "2026-11-06",
       "download": "https://github.com/landsat77/jazz-jackrabbit-gnw/releases/download/v1.0.6/Jazz-v1.0.6.zip",
       "file": "Jazz-v1.0.6.zip",
+      "notes": true,
+      "published": "2026-11-06T05:42:17Z",
       "size": 1471389,
       "url": "https://github.com/landsat77/jazz-jackrabbit-gnw/releases/tag/v1.0.6",
       "version": "v1.0.6"
@@ -633,6 +689,8 @@
       "date": "2026-10-19",
       "download": "https://github.com/landsat77/music-player-gnw/releases/download/v1.2.1/MusicPlayer-v1.2.1.zip",
       "file": "MusicPlayer-v1.2.1.zip",
+      "notes": true,
+      "published": "2026-10-19T08:27:58Z",
       "size": 240311,
       "url": "https://github.com/landsat77/music-player-gnw/releases/tag/v1.2.1",
       "version": "v1.2.1"
@@ -644,6 +702,8 @@
       "date": "2026-10-25",
       "download": "https://github.com/landsat77/prince-of-persia-gnw/releases/download/v1.2.2/PrinceOfPersia-v1.2.2.zip",
       "file": "PrinceOfPersia-v1.2.2.zip",
+      "notes": true,
+      "published": "2026-10-25T08:33:06Z",
       "size": 997286,
       "url": "https://github.com/landsat77/prince-of-persia-gnw/releases/tag/v1.2.2",
       "version": "v1.2.2"
@@ -655,6 +715,8 @@
       "date": "2026-10-25",
       "download": "https://github.com/landsat77/rick-dangerous-gnw/releases/download/v1.0.0/RickDangerous-v1.0.0.zip",
       "file": "RickDangerous-v1.0.0.zip",
+      "notes": true,
+      "published": "2026-10-25T18:35:33Z",
       "size": 1524702,
       "url": "https://github.com/landsat77/rick-dangerous-gnw/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -666,6 +728,8 @@
       "date": "2026-10-25",
       "download": "https://github.com/landsat77/sdbench-gnw/releases/download/v1.1.1/SDBench-v1.1.1.zip",
       "file": "SDBench-v1.1.1.zip",
+      "notes": true,
+      "published": "2026-10-25T16:40:40Z",
       "size": 31040,
       "url": "https://github.com/landsat77/sdbench-gnw/releases/tag/v1.1.1",
       "version": "v1.1.1"
@@ -677,6 +741,8 @@
       "date": "2026-11-01",
       "download": "https://github.com/landsat77/second-reality-gnw/releases/download/v1.1.0/SecondReality-v1.1.0.zip",
       "file": "SecondReality-v1.1.0.zip",
+      "notes": true,
+      "published": "2026-11-01T10:08:18Z",
       "size": 2409666,
       "url": "https://github.com/landsat77/second-reality-gnw/releases/tag/v1.1.0",
       "version": "v1.1.0"
@@ -688,6 +754,8 @@
       "date": "2026-10-19",
       "download": "https://github.com/landsat77/tyrian-gnw/releases/download/v1.0.3/Tyrian-v1.0.3.zip",
       "file": "Tyrian-v1.0.3.zip",
+      "notes": true,
+      "published": "2026-10-19T08:52:49Z",
       "size": 1256729,
       "url": "https://github.com/landsat77/tyrian-gnw/releases/tag/v1.0.3",
       "version": "v1.0.3"
@@ -699,6 +767,8 @@
       "date": "2026-10-25",
       "download": "https://github.com/landsat77/vvvvvv-gnw/releases/download/v1.0.1/VVVVVV-v1.0.1.zip",
       "file": "VVVVVV-v1.0.1.zip",
+      "notes": true,
+      "published": "2026-10-25T03:07:18Z",
       "size": 736545,
       "url": "https://github.com/landsat77/vvvvvv-gnw/releases/tag/v1.0.1",
       "version": "v1.0.1"
@@ -710,6 +780,8 @@
       "date": "2026-10-19",
       "download": "https://github.com/landsat77/wolf3d-gnw/releases/download/v1.0.1/Wolf3D-v1.0.1.zip",
       "file": "Wolf3D-v1.0.1.zip",
+      "notes": true,
+      "published": "2026-10-19T08:41:49Z",
       "size": 287682,
       "url": "https://github.com/landsat77/wolf3d-gnw/releases/tag/v1.0.1",
       "version": "v1.0.1"
@@ -721,6 +793,8 @@
       "date": "2026-09-11",
       "download": "https://github.com/osirisad/retro-go-bart-simpsons-cupcake-crisis/releases/download/v1.3.1/Cupcake-v1.3.1.zip",
       "file": "Cupcake-v1.3.1.zip",
+      "notes": true,
+      "published": "2026-09-11T23:41:45Z",
       "size": 372458,
       "url": "https://github.com/osirisad/retro-go-bart-simpsons-cupcake-crisis/releases/tag/v1.3.1",
       "version": "v1.3.1"
@@ -746,6 +820,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-23T16:00:01Z",
       "size": 13838,
       "url": "https://github.com/sylverb/LCD-Game-Emulator-retro-go-sd/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -757,6 +833,8 @@
       "date": "2026-10-10",
       "download": "https://github.com/sylverb/NXEngine-retro-go-sd/releases/download/v1.0.3/CaveStory_en-v1.0.3.zip",
       "file": "CaveStory_en-v1.0.3.zip",
+      "notes": true,
+      "published": "2026-10-10T19:52:10Z",
       "size": 1323418,
       "url": "https://github.com/sylverb/NXEngine-retro-go-sd/releases/tag/v1.0.3",
       "version": "v1.0.3"
@@ -782,6 +860,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-09-06T20:34:16Z",
       "size": 34057,
       "url": "https://github.com/sylverb/PokeMini-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"
@@ -828,6 +908,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-23T10:22:59Z",
       "size": 49784,
       "url": "https://github.com/sylverb/SMSPlusGX-retro-go-sd/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -859,6 +941,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-23T12:44:46Z",
       "size": 352709,
       "url": "https://github.com/sylverb/blueMSX-retro-go-sd/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -885,6 +969,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-08-31T21:08:40Z",
       "size": 83803,
       "url": "https://github.com/sylverb/caprice32-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"
@@ -896,6 +982,8 @@
       "date": "2026-09-15",
       "download": "https://github.com/sylverb/ccleste-retro-go-sd/releases/download/v0.0.2/Celeste-v0.0.2.zip",
       "file": "Celeste-v0.0.2.zip",
+      "notes": true,
+      "published": "2026-09-15T20:54:08Z",
       "size": 28896,
       "url": "https://github.com/sylverb/ccleste-retro-go-sd/releases/tag/v0.0.2",
       "version": "v0.0.2"
@@ -921,6 +1009,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-09-11T06:22:35Z",
       "size": 200706,
       "url": "https://github.com/sylverb/doom-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"
@@ -932,6 +1022,8 @@
       "date": "2026-09-11",
       "download": "https://github.com/sylverb/durak-retro-go-sd/releases/download/v0.0.1/Duren-v0.0.1.zip",
       "file": "Duren-v0.0.1.zip",
+      "notes": true,
+      "published": "2026-09-11T11:49:49Z",
       "size": 2865375,
       "url": "https://github.com/sylverb/durak-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"
@@ -963,6 +1055,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-23T09:35:43Z",
       "size": 196766,
       "url": "https://github.com/sylverb/fceumm-retro-go-sd/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -974,6 +1068,8 @@
       "date": "2026-12-24",
       "download": "https://github.com/sylverb/game-and-watch-retro-go-sd/releases/download/v2.0.0/retro-go_update.bin",
       "file": "retro-go_update.bin",
+      "notes": true,
+      "published": "2026-12-24T16:50:59Z",
       "size": 5615620,
       "url": "https://github.com/sylverb/game-and-watch-retro-go-sd/releases/tag/v2.0.0",
       "version": "v2.0.0"
@@ -1000,6 +1096,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-23T11:49:47Z",
       "size": 225593,
       "url": "https://github.com/sylverb/gba-retro-go-sd/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -1027,6 +1125,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-23T12:51:20Z",
       "size": 149219,
       "url": "https://github.com/sylverb/gngeo-retro-go-sd/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -1054,6 +1154,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-23T13:14:04Z",
       "size": 104997,
       "url": "https://github.com/sylverb/gwenesis-retro-go-sd/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -1080,6 +1182,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-23T12:19:01Z",
       "size": 28803,
       "url": "https://github.com/sylverb/lynx-retro-go-sd/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -1091,6 +1195,8 @@
       "date": "2026-09-15",
       "download": "https://github.com/sylverb/mine-sweeper-retro-go-sd/releases/download/v0.0.1/MineSweeper-v0.0.1.zip",
       "file": "MineSweeper-v0.0.1.zip",
+      "notes": true,
+      "published": "2026-09-15T10:28:20Z",
       "size": 16352,
       "url": "https://github.com/sylverb/mine-sweeper-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"
@@ -1116,6 +1222,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-09-10T20:16:10Z",
       "size": 18703,
       "url": "https://github.com/sylverb/o2em-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"
@@ -1146,6 +1254,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-23T14:11:48Z",
       "size": 36713,
       "url": "https://github.com/sylverb/oswan-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"
@@ -1191,6 +1301,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-23T09:56:57Z",
       "size": 128207,
       "url": "https://github.com/sylverb/pce-go-retro-go-sd/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -1202,6 +1314,8 @@
       "date": "2026-09-14",
       "download": "https://github.com/sylverb/pong-retro-go-sd/releases/download/v0.0.2/Pong-v0.0.2.zip",
       "file": "Pong-v0.0.2.zip",
+      "notes": true,
+      "published": "2026-09-14T20:08:31Z",
       "size": 13725,
       "url": "https://github.com/sylverb/pong-retro-go-sd/releases/tag/v0.0.2",
       "version": "v0.0.2"
@@ -1229,6 +1343,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-23T13:07:32Z",
       "size": 11490,
       "url": "https://github.com/sylverb/potator-retro-go-sd/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -1255,6 +1371,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-09-06T16:49:50Z",
       "size": 19464,
       "url": "https://github.com/sylverb/prosystem-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"
@@ -1282,6 +1400,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-09-20T17:58:56Z",
       "size": 64280,
       "url": "https://github.com/sylverb/race-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"
@@ -1293,6 +1413,8 @@
       "date": "2026-09-08",
       "download": "https://github.com/sylverb/smw-retro-go-sd/releases/download/v0.0.1/Super.Mario.World-v0.0.1.zip",
       "file": "Super.Mario.World-v0.0.1.zip",
+      "notes": true,
+      "published": "2026-09-08T11:51:59Z",
       "size": 244372,
       "url": "https://github.com/sylverb/smw-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"
@@ -1304,6 +1426,8 @@
       "date": "2026-09-15",
       "download": "https://github.com/sylverb/snake-retro-go-sd/releases/download/v0.0.2/Snake-v0.0.2.zip",
       "file": "Snake-v0.0.2.zip",
+      "notes": true,
+      "published": "2026-09-15T10:30:44Z",
       "size": 17950,
       "url": "https://github.com/sylverb/snake-retro-go-sd/releases/tag/v0.0.2",
       "version": "v0.0.2"
@@ -1332,6 +1456,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-23T11:27:07Z",
       "size": 369790,
       "url": "https://github.com/sylverb/snes-retro-go-sd/releases/tag/v1.0.0",
       "version": "v1.0.0"
@@ -1358,6 +1484,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-09-06T16:14:47Z",
       "size": 131671,
       "url": "https://github.com/sylverb/stella2014-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"
@@ -1369,6 +1497,8 @@
       "date": "2026-09-09",
       "download": "https://github.com/sylverb/tama-retro-go-sd/releases/download/v0.0.1/TamagotchiP1-v0.0.1.zip",
       "file": "TamagotchiP1-v0.0.1.zip",
+      "notes": true,
+      "published": "2026-09-09T20:31:43Z",
       "size": 23471,
       "url": "https://github.com/sylverb/tama-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"
@@ -1403,6 +1533,8 @@
           }
         ]
       },
+      "notes": true,
+      "published": "2026-12-27T12:40:17Z",
       "size": 34416,
       "url": "https://github.com/sylverb/tgb-dual-retro-go-sd/releases/tag/v1.0.1",
       "version": "v1.0.1"
@@ -1414,6 +1546,8 @@
       "date": "2026-09-08",
       "download": "https://github.com/sylverb/zelda3-retro-go-sd/releases/download/v0.0.1/Zelda.3-v0.0.1.zip",
       "file": "Zelda.3-v0.0.1.zip",
+      "notes": true,
+      "published": "2026-09-08T11:50:16Z",
       "size": 376762,
       "url": "https://github.com/sylverb/zelda3-retro-go-sd/releases/tag/v0.0.1",
       "version": "v0.0.1"

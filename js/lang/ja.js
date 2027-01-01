@@ -56,4 +56,12 @@ export default {
   bios_inc: "BIOS 同梱",
   officials: "公式",
   extractor: "データを作成",
+  news: "新着",
+  news_hint: "最新バージョンの日付順に並べ替え",
+  notes: "リリースノート",
+  notes_older: "GitHub で以前のバージョンを見る",
+  notes_loading: "リリースノートを読み込み中…",
+  notes_error: "リリースノートを読み込めませんでした。GitHub で読めます。",
+  notes_cut: "続きは GitHub にあります。",
+  close: "閉じる",
 };

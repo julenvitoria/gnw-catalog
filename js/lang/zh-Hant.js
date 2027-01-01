@@ -56,4 +56,12 @@ export default {
   bios_inc: "已附帶 BIOS",
   officials: "官方",
   extractor: "產生資料",
+  news: "最新動態",
+  news_hint: "依最新版本的日期排序",
+  notes: "版本說明",
+  notes_older: "在 GitHub 上查看先前版本",
+  notes_loading: "正在載入版本說明…",
+  notes_error: "無法載入版本說明。你可以在 GitHub 上閱讀。",
+  notes_cut: "版本說明的其餘部分請見 GitHub。",
+  close: "關閉",
 };

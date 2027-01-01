@@ -14,6 +14,10 @@ enlace de descarga a la última versión de cada proyecto.
   oficiales, cores, homebrews, herramientas) y un buscador. El filtro elegido se recuerda.
 - **La última versión** de cada uno, con su fecha y un botón de descarga. Si hay una
   pre-release más nueva, también aparece, marcada como tal.
+- **Novedades**: un botón que ordena por la fecha de la última versión, lo más nuevo
+  primero, con cualquier filtro o búsqueda. También se recuerda.
+- **Las notas de la última versión** de cada proyecto, sin salir de la página, y un
+  enlace a las anteriores en GitHub.
 - **El firmware** en su propio panel arriba, con la RC (pre-release) que necesitan los
   cores y homebrews nuevos, y cómo instalarlo.
 - **De cada core:** las pestañas que añade en la consola, su carpeta en `/roms/`, las

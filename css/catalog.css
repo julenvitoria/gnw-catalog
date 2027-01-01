@@ -99,3 +99,54 @@
 .badge--official { background: rgba(231, 205, 120, .16); color: var(--gw-cream); }
 .item__inst { margin: 0; font-size: 12.5px; color: var(--gw-cream); }
 .item__inst::before { content: "▸ "; }
+
+/* "What's new": a switch beside the filters, and each card's date while it is on */
+.news {
+  display: inline-flex; align-items: center; gap: 6px; font: inherit; font-weight: 600; font-size: 14px;
+  color: var(--gw-cream); cursor: pointer; background: transparent; border: 1px solid var(--gw-cream); border-radius: 999px; padding: 7px 12px;
+}
+.news svg { width: 16px; height: 16px; fill: currentColor; }
+.news:hover { background: rgba(231, 205, 120, .12); }
+.news[aria-pressed="true"] { background: var(--gw-cream); color: #1a1a1a; }
+.news:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.item__when { margin: 0; font-size: 14.5px; font-weight: 700; color: var(--gw-cream); font-variant-numeric: tabular-nums; }
+
+/* the notes of a version, over the page (js/notes.js) */
+.notes {
+  width: min(720px, calc(100vw - 24px)); max-width: none; max-height: min(86vh, 900px); max-height: min(86dvh, 900px); padding: 0; overflow: hidden;
+  color: var(--text); background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--gw-cream);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+}
+.notes[open] { display: flex; flex-direction: column; }
+.notes::backdrop { background: rgba(4, 7, 12, .72); }
+html:has(.notes[open]) { overflow: hidden; }
+.notes__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 14px 16px 12px; border-bottom: 1px solid var(--border); }
+.notes__head > div { min-width: 0; }
+.notes__head h2 { margin: 0; font-size: 19px; overflow-wrap: anywhere; }
+.notes__head p { margin: 2px 0 0; font-size: 14px; font-weight: 600; color: var(--gw-cream); overflow-wrap: anywhere; }
+.notes__x {
+  flex: none; width: 40px; height: 40px; font: inherit; font-size: 17px; cursor: pointer;
+  color: var(--text); background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 10px;
+}
+.notes__langs { display: flex; gap: 6px; margin-top: 8px; }
+.notes__langs button {
+  font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; color: var(--text-muted);
+  background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px;
+}
+.notes__langs button[aria-pressed="true"] { color: var(--text); border-color: var(--gw-cream); }
+.notes button:focus-visible, .notes__body:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.notes__body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 16px 14px; font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; }
+.notes__body h3 { margin: 18px 0 6px; font-size: 17px; }
+.notes__body h4 { margin: 16px 0 4px; font-size: 15px; color: var(--gw-cream); }
+.notes__body p { margin: 10px 0; }
+.notes__body ul, .notes__body ol { margin: 8px 0; padding-left: 22px; }
+.notes__body li { margin: 5px 0; }
+.notes__body hr { border: 0; border-top: 1px solid var(--border); margin: 16px 0; }
+.notes__body code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; background: var(--bg-input); border-radius: 5px; padding: 1px 5px; }
+.notes__body pre { margin: 10px 0; padding: 10px 12px; overflow-x: auto; background: var(--bg-input); border: 1px solid var(--border); border-radius: 8px; }
+.notes__body pre code { padding: 0; background: none; overflow-wrap: normal; }
+.notes__body blockquote { margin: 10px 0; padding-left: 12px; border-left: 3px solid var(--border); color: var(--text-muted); }
+.notes__table { overflow-x: auto; margin: 10px 0; }
+.notes__table table { border-collapse: collapse; font-size: 13.5px; }
+.notes__table th, .notes__table td { border: 1px solid var(--border); padding: 5px 9px; text-align: left; vertical-align: top; overflow-wrap: normal; }
+.notes__foot { padding: 11px 16px; border-top: 1px solid var(--border); font-size: 14px; }

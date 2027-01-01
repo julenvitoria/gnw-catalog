@@ -56,4 +56,12 @@ export default {
   bios_inc: "BIOS enthalten",
   officials: "Offiziell",
   extractor: "Daten erstellen",
+  news: "Neuigkeiten",
+  news_hint: "Nach dem Datum der neuesten Version sortieren",
+  notes: "Versionshinweise",
+  notes_older: "Frühere Versionen auf GitHub",
+  notes_loading: "Versionshinweise werden geladen…",
+  notes_error: "Die Versionshinweise konnten nicht geladen werden. Du kannst sie auf GitHub lesen.",
+  notes_cut: "Die Versionshinweise gehen auf GitHub weiter.",
+  close: "Schließen",
 };

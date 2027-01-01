@@ -56,4 +56,12 @@ export default {
   bios_inc: "BIOS 포함",
   officials: "공식",
   extractor: "데이터 만들기",
+  news: "새 소식",
+  news_hint: "최신 버전 날짜순으로 정렬",
+  notes: "릴리스 노트",
+  notes_older: "GitHub에서 이전 버전 보기",
+  notes_loading: "릴리스 노트를 불러오는 중…",
+  notes_error: "릴리스 노트를 불러오지 못했습니다. GitHub에서 읽을 수 있습니다.",
+  notes_cut: "나머지 내용은 GitHub에 있습니다.",
+  close: "닫기",
 };

@@ -63,10 +63,11 @@ export function t(key, vars) {
   return s;
 }
 
-// Fill every [data-i18n] element (text) and [data-i18n-ph] (placeholder).
+// Fill every [data-i18n] element (text), [data-i18n-ph] (placeholder) and [data-i18n-title] (title).
 export function applyTexts(rootEl = document) {
   for (const el of rootEl.querySelectorAll("[data-i18n]")) el.textContent = t(el.dataset.i18n);
   for (const el of rootEl.querySelectorAll("[data-i18n-ph]")) el.placeholder = t(el.dataset.i18nPh);
+  for (const el of rootEl.querySelectorAll("[data-i18n-title]")) el.title = t(el.dataset.i18nTitle);
   document.title = `${t("title")} — ${t("tagline")}`;
 }
 

@@ -1,9 +1,11 @@
 // The catalog page: catalog.json (the projects, edited by hand) + versions.json
-// (their latest releases, written every 8 hours by .github/workflows/versions.yml).
+// (their latest releases, written every half hour by .github/workflows/versions.yml).
+// What their authors say of each one is in notes.json, read by notes.js when asked for.
 import { LANGS, initialLang, saveLang, setLang, lang, t, applyTexts, fmtSize } from "./i18n.js";
+import { openNotes } from "./notes.js";
 
 const $ = (id) => document.getElementById(id);
-const state = { items: [], firmware: null, versions: {}, kind: "all", q: "" };
+const state = { items: [], firmware: null, versions: {}, kind: "all", news: false, q: "" };
 
 // ------------------------------------------------------------ language
 const langSel = $("lang");
@@ -26,6 +28,15 @@ for (const chip of document.querySelectorAll("[data-kind]")) {
     render();
   });
 }
+// "What's new": by the date of the latest version instead of by name, along
+// with whatever the filters and the search box show.
+const NEWS_KEY = "gnw-catalog.news";
+try { state.news = localStorage.getItem(NEWS_KEY) === "1"; } catch { /* default */ }
+$("news").addEventListener("click", () => {
+  state.news = !state.news;
+  try { localStorage.setItem(NEWS_KEY, state.news ? "1" : "0"); } catch { /* not remembered */ }
+  render();
+});
 $("q").addEventListener("input", () => { state.q = $("q").value; render(); });
 
 // ------------------------------------------------------------ data
@@ -48,6 +59,13 @@ function vers(repo) {
   if ("release" in v || "pre" in v) return { release: v.release || null, pre: v.pre || null };
   return { release: v, pre: null };
 }
+
+// The newest version of a project, pre-release or not, and when it came out.
+function latest(it) {
+  const v = it.web ? null : vers(it.repo);
+  return (v && (v.pre || v.release)) || null;
+}
+const when = (it) => { const r = latest(it); return r ? r.published || r.date || "" : ""; };
 
 // A description in the page's language, else English, else Spanish.
 function desc(it) {
@@ -96,7 +114,10 @@ function card(it) {
   const by = el("a", "", t("by", { a: owner(it) }));
   by.href = `https://github.com/${owner(it)}`;
   meta.append(by);
-  c.append(head, meta, el("p", "item__desc", desc(it)));
+  const last = latest(it);
+  c.append(head);
+  if (state.news && last) c.append(el("p", "item__when", fmtDate(last.date)));
+  c.append(meta, el("p", "item__desc", desc(it)));
   if ((state.versions._installer || []).includes(it.repo)) c.append(el("p", "item__inst", t("in_installer")));
   if (it.data) c.append(el("p", "item__data", t(it.data === "free" ? "data_free" : "data_own")));
   const systems = v && ((v.pre?.info?.systems) || (v.release?.info?.systems));
@@ -185,6 +206,12 @@ function card(it) {
       actions.append(a);
     }
   }
+  if (last?.notes) {
+    const b = el("button", "btn", t("notes"));
+    b.type = "button"; b.setAttribute("aria-haspopup", "dialog");
+    b.addEventListener("click", () => openNotes(it, last, fmtDate(last.date)));
+    actions.append(b);
+  }
   const code = el("a", "btn", t("repo"));
   code.href = `https://github.com/${it.repo}`; code.target = "_blank"; code.rel = "noopener";
   actions.append(code);
@@ -225,7 +252,7 @@ function renderFirmware() {
   $("fw-note").hidden = !v.pre;
 }
 
-// (by name in every view: each card says what it is; the chips show one kind)
+// (by name, or the newest first with "What's new"; those without versions go last)
 function render() {
   if (!state.items.length) return;
   renderFirmware();
@@ -238,8 +265,11 @@ function render() {
     chip.setAttribute("aria-checked", String(k === state.kind));
     chip.querySelector("b").textContent = searched.filter((it) => inKind(it, k)).length;
   }
+  $("news").setAttribute("aria-pressed", String(state.news));
+  const byName = (a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }) || !!b.official - !!a.official;
+  const byDate = (a, b) => (when(a) < when(b)) - (when(a) > when(b)) || byName(a, b);
   const shown = searched.filter((it) => inKind(it, state.kind))
-    .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }) || !!b.official - !!a.official);
+    .sort(state.news ? byDate : byName);
   const grid = $("grid");
   grid.textContent = "";
   for (const it of shown) grid.append(card(it));

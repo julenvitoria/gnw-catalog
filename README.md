@@ -14,6 +14,10 @@ download link to each project's latest release.
   homebrews, tools) and a search box. The filter you pick is remembered.
 - **The latest version** of each one, with its date and a download button. When a newer
   pre-release exists, it is shown too, marked as such.
+- **What's new**: a button that sorts by the date of the latest version, newest first,
+  with any filter or search. It is remembered too.
+- **The release notes** of each project's latest version, without leaving the page, and a
+  link to the earlier ones on GitHub.
 - **The firmware** on its own panel at the top, with the RC (pre-release) that new cores
   and homebrews need, and how to install it.
 - **For each core:** the tabs it adds on the console, their `/roms/` folder and the file

@@ -56,4 +56,12 @@ export default {
   bios_inc: "BIOS incluse",
   officials: "Officiels",
   extractor: "Créer les données",
+  news: "Nouveautés",
+  news_hint: "Trier par date de la dernière version",
+  notes: "Notes de version",
+  notes_older: "Versions précédentes sur GitHub",
+  notes_loading: "Chargement des notes…",
+  notes_error: "Impossible de charger les notes. Vous pouvez les lire sur GitHub.",
+  notes_cut: "La suite des notes est sur GitHub.",
+  close: "Fermer",
 };

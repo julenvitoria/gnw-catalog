@@ -20,6 +20,13 @@
   the `.bin` (once per version): the tabs it adds, their `/roms/` folder and
   extensions, and which firmware it is for. The
   page reads that file, so it never has to ask GitHub on every visit.
+- The same run writes `notes.json`: the release notes of each project's latest version
+  (up to 20,000 characters). It is a file of its own, downloaded only when somebody opens
+  some notes. If GitHub does not answer for a project, its last good notes are kept.
+- The notes are written by others, so `js/notes.js` never uses them as HTML: it reads the
+  simple Markdown in them (headings, lists, bold, code, tables, `https` links) and puts the
+  words in as plain text. Images, HTML and other links are left out. Notes with an
+  "English" and an "Español" heading open in the page's language.
 - A project the firmware's installer bundles that has no entry here gets an
   issue ("Falta en el catálogo: owner/repo", label `falta-en-catalogo`) with
   its release and header; it closes itself once the entry is added.

@@ -22,6 +22,13 @@
   versión): las pestañas que añade, su carpeta en `/roms/`, las extensiones y
   para qué firmware es. La página lee ese archivo, así que no consulta a GitHub en cada
   visita.
+- La misma ejecución escribe `notes.json`: las notas de la última versión de cada proyecto
+  (hasta 20 000 caracteres). Es un archivo aparte, que solo se descarga cuando alguien abre
+  unas notas. Si GitHub no responde para un proyecto, se conservan sus últimas notas buenas.
+- Las notas las escriben otros, así que `js/notes.js` nunca las usa como HTML: lee el
+  Markdown sencillo que llevan (títulos, listas, negrita, código, tablas, enlaces `https`) y
+  pone las palabras como texto. Las imágenes, el HTML y los demás enlaces se quitan. Las notas
+  con un título «English» y otro «Español» se abren en el idioma de la página.
 - Si el instalador del firmware incluye un proyecto que no tiene ficha aquí,
   se abre un issue («Falta en el catálogo: owner/repo», etiqueta
   `falta-en-catalogo`) con su release y su cabecera; se cierra solo cuando se
